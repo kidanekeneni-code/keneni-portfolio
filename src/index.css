@@ -1,0 +1,292 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Color Combo 01 — Dark Ocean Blue (#002B4C), Ice Effect (#C0EBFF), Summer Orange (#F59E71)
+ * over Deep Black (#050505 / #0A0A0A) & Black-Palette Greys (#242426 / #2D2D30 / #38383D).
+ * Both themes stay dark-ocean based (never a white page, zero red anywhere).
+ */
+:root {
+  /* Alternate Deep Ocean Blue mode (when toggled) — ocean-forward dark surface, never white */
+  --canvas-bg: #03192B;
+  --canvas-grad: linear-gradient(155deg, #002B4C 0%, #061D33 48%, #0A0A0A 100%);
+  --surface-card: rgba(0, 43, 76, 0.52);
+  --surface-card-solid: #092238;
+  --surface-card-alt: rgba(192, 235, 255, 0.08);
+  --border-subtle: rgba(192, 235, 255, 0.18);
+  --border-hover: rgba(192, 235, 255, 0.34);
+  --border-divider: #2D2D30;
+  --border-input: #38383D;
+  --text-primary: #F4F4F5;
+  --text-ice: #C0EBFF;
+  --text-muted: rgba(192, 235, 255, 0.76);
+  --text-subtle: #89A3B2;
+  --accent-warm: #F59E71;
+  --accent-gold-line: rgba(176, 141, 87, 0.45);
+  --heading-grad: linear-gradient(135deg, #C0EBFF 0%, #E8F8FF 52%, #F4F4F5 100%);
+  --cta-grad: linear-gradient(135deg, #F59E71 0%, #F7B18C 100%);
+  --cta-text: #050505;
+  --cta-glow: rgba(245, 158, 113, 0.34);
+  --focus-accent: #F59E71;
+  --orb-ocean: rgba(0, 43, 76, 0.92);
+  --orb-ice: rgba(192, 235, 255, 0.17);
+  --orb-orange: rgba(245, 158, 113, 0.14);
+  --glass-bg: rgba(0, 34, 61, 0.78);
+  --portrait-bg: #C0EBFF;
+}
+
+.dark {
+  /* Default Main Palette — Deep Black base (#050505 / #0A0A0A) blended into Dark Ocean Blue (#002B4C) */
+  --canvas-bg: #050505;
+  --canvas-grad: linear-gradient(160deg, #050505 0%, #071421 36%, #002B4C 78%, #0A0A0A 100%);
+  --surface-card: rgba(0, 43, 76, 0.30);
+  --surface-card-solid: #0C1722;
+  --surface-card-alt: rgba(18, 18, 18, 0.85);
+  --border-subtle: rgba(192, 235, 255, 0.15);
+  --border-hover: rgba(192, 235, 255, 0.30);
+  --border-divider: #242426;
+  --border-input: #2D2D30;
+  --text-primary: #F4F4F5;
+  --text-ice: #C0EBFF;
+  --text-muted: rgba(192, 235, 255, 0.72);
+  --text-subtle: #6A6A73;
+  --accent-warm: #F59E71;
+  --accent-gold-line: rgba(176, 141, 87, 0.42);
+  --heading-grad: linear-gradient(135deg, #C0EBFF 0%, #E6F7FF 52%, #F4F4F5 100%);
+  --cta-grad: linear-gradient(135deg, #F59E71 0%, #F7AE87 100%);
+  --cta-text: #002B4C;
+  --cta-glow: rgba(245, 158, 113, 0.30);
+  --focus-accent: #F59E71;
+  --orb-ocean: rgba(0, 43, 76, 0.88);
+  --orb-ice: rgba(192, 235, 255, 0.13);
+  --orb-orange: rgba(245, 158, 113, 0.12);
+  --glass-bg: rgba(7, 19, 31, 0.78);
+  --portrait-bg: #C0EBFF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--canvas-bg);
+    color: var(--text-primary);
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--canvas-bg);
+    background-image: var(--canvas-grad);
+    background-attachment: fixed;
+    color: var(--text-primary);
+    overflow-x: hidden;
+    transition: background-color 250ms ease, color 250ms ease;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--focus-accent);
+    outline-offset: 2px;
+  }
+}
+
+.font-display-syne {
+  font-family: 'Syne', -apple-system, BlinkMacSystemFont, sans-serif;
+  text-wrap: balance;
+}
+
+.text-gradient-display {
+  background: var(--heading-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-accent-gradient {
+  background: var(--cta-grad);
+  color: var(--cta-text);
+  transition: transform 250ms ease, box-shadow 250ms ease, filter 250ms ease;
+}
+
+.btn-accent-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px -6px var(--cta-glow);
+  filter: brightness(1.04);
+}
+
+.bento-card {
+  background: linear-gradient(155deg, var(--surface-card) 0%, rgba(10, 10, 10, 0.86) 100%);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: border-color 250ms ease, transform 250ms ease, background-color 250ms ease;
+}
+
+.bento-card:hover {
+  border-color: var(--border-hover);
+}
+
+.glass-nav {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-subtle);
+}
+
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 0.45rem 0.9rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-subtle);
+  background-color: rgba(0, 43, 76, 0.42);
+  color: var(--text-ice);
+}
+
+/* Subtle dark-gold premium hairline accent (used very sparingly) */
+.accent-gold-divider {
+  border-color: var(--accent-gold-line);
+}
+
+/* Slowly drifting blurry ambient backdrop orbs (20-30s gentle drift) */
+@keyframes orbDriftOcean {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-44px, 34px, 0) scale(1.1);
+  }
+}
+
+@keyframes orbDriftIce {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(42px, -30px, 0) scale(1.08);
+  }
+}
+
+@keyframes orbDriftOrange {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-32px, -36px, 0) scale(1.07);
+  }
+}
+
+.ambient-orb-ocean {
+  background: radial-gradient(circle at center, var(--orb-ocean) 0%, rgba(0, 43, 76, 0) 70%);
+  filter: blur(120px);
+  animation: orbDriftOcean 24s ease-in-out infinite;
+}
+
+.ambient-orb-ice {
+  background: radial-gradient(circle at center, var(--orb-ice) 0%, rgba(192, 235, 255, 0) 70%);
+  filter: blur(120px);
+  animation: orbDriftIce 28s ease-in-out infinite;
+}
+
+.ambient-orb-orange {
+  background: radial-gradient(circle at center, var(--orb-orange) 0%, rgba(245, 158, 113, 0) 70%);
+  filter: blur(120px);
+  animation: orbDriftOrange 22s ease-in-out infinite;
+}
+
+/* Continuous 12s linear infinite CSS rotation for hero circular SVG badge */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-12s {
+  animation: spinSlow 12s linear infinite;
+}
+
+/* Portfolio image hover scale */
+.portfolio-zoom {
+  transition: transform 400ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .portfolio-zoom {
+  transform: scale(1.03);
+}
+
+/* Bottom-border-only contact inputs */
+.minimal-input {
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border-input);
+  padding: 0.85rem 0.15rem;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  transition: border-color 250ms ease;
+}
+
+.minimal-input::placeholder {
+  color: var(--text-muted);
+}
+
+.minimal-input:focus {
+  outline: none;
+  border-bottom-color: var(--focus-accent);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--canvas-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2D2D30;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(192, 235, 255, 0.32);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ambient-orb-ocean,
+  .ambient-orb-ice,
+  .ambient-orb-orange,
+  .animate-spin-12s {
+    animation: none !important;
+  }
+  .btn-accent-gradient:hover,
+  .bento-card:hover,
+  .group:hover .portfolio-zoom,
+  a:hover,
+  button:hover,
+  [class*="hover:-translate-y"]:hover,
+  .group:hover [class*="group-hover:translate-"] {
+    transform: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

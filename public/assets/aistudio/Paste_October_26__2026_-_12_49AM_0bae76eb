@@ -1,0 +1,1198 @@
+PROJECT: Build an Award-Worthy, Ultra-Modern, Immersive 3D Developer Portfolio
+1. Project Vision
+
+Create a premium, ultra-modern, highly interactive, visually extraordinary 3D portfolio website for a creative developer and UI/UX designer.
+
+The website must feel like an immersive digital universe, combining cinematic 3D environments, futuristic interface design, responsive interactions, fluid animations, and sophisticated visual storytelling.
+
+Do not build a conventional portfolio with a dark background, glowing buttons, and a few floating cards.
+
+Build an interactive digital experience that demonstrates exceptional frontend engineering, UI/UX design, 3D development, motion design, and attention to detail.
+
+The experience should combine the visual quality of a premium digital agency, the interactivity of an experimental creative-development studio, and the usability of a professionally engineered product.
+
+Primary objectives
+Create an unforgettable first impression within the first three seconds.
+Make the entire website feel alive and responsive to user input.
+Use genuine 3D environments and objects wherever they meaningfully improve the experience.
+Make transitions between sections feel connected and intentional.
+Showcase website recreations, Android applications, social-media projects, and UI design experiments.
+Demonstrate real technical capability through functional interactions and polished implementation.
+Maintain excellent readability, accessibility, responsiveness, and performance.
+Deliver complete, maintainable, production-ready code rather than a static visual mockup.
+
+Core design principle: Every interaction must have a purpose. Every animation must contribute to the experience. Every visual effect must support the content rather than compete with it.
+
+2. Visual Identity and Art Direction
+
+Develop a distinctive visual identity with the following characteristics:
+
+Futuristic.
+Cinematic.
+Premium.
+Minimal but expressive.
+Technically sophisticated.
+Immersive.
+Experimental without becoming confusing.
+Highly polished and visually cohesive.
+Color system
+
+Use a predominantly dark visual environment.
+
+Suggested palette:
+
+Primary background: #08090D
+Secondary background: #10131B
+Elevated surfaces: #171B27
+Primary text: #F5F7FF
+Secondary text: #A5ADC0
+Electric blue: #5B8CFF
+Neon violet: #A855F7
+Cyan highlight: #54E4FF
+Subtle borders: rgba(255,255,255,0.12)
+
+Use gradients, luminous edges, translucent surfaces, and environmental lighting selectively.
+
+Avoid excessive neon, excessive glassmorphism, unnecessary glowing borders, and repetitive gradient backgrounds.
+
+Provide an optional light theme with a complete, carefully designed color system rather than simply changing the background to white.
+
+Typography
+
+Use a distinctive combination of:
+
+Large editorial display typography.
+Clean geometric sans-serif headings.
+Highly readable body typography.
+Monospaced technical labels.
+Carefully controlled letter spacing.
+Responsive font sizes using CSS clamp().
+
+Typography should become part of the visual composition.
+
+Use animated text reveals, character staggering, line masking, and variable font weights where appropriate.
+
+Animations must not make text difficult to read or delay access to important information.
+
+3. Signature Experience: The Interactive Digital Universe
+
+Create a unique visual centerpiece that gives the portfolio its own identity.
+
+Main concept
+
+The opening screen contains a sophisticated 3D environment with a floating, sculptural digital object.
+
+Possible elements include:
+
+A rotating geometric structure.
+Floating glass panels.
+Metallic and translucent surfaces.
+A subtle particle field.
+Volumetric-looking lighting where performance allows.
+Reflective surfaces.
+Procedurally animated shapes.
+Atmospheric depth and layered backgrounds.
+Small floating technical labels.
+
+Choose a cohesive artistic direction rather than combining every possible effect.
+
+Cursor interaction
+
+On desktop:
+
+The main 3D object responds subtly to pointer movement.
+Camera position shifts according to pointer coordinates.
+Objects react with smooth interpolation rather than instant movement.
+Hovering over interactive elements creates depth and visual feedback.
+Interactive objects may rotate, expand, or reveal additional information.
+Magnetic buttons follow the cursor slightly within a limited radius.
+Custom cursor states communicate whether an element is clickable, draggable, or interactive.
+
+Avoid making the entire page follow the cursor aggressively.
+
+Scroll interaction
+
+As the visitor scrolls:
+
+The camera gradually changes position.
+The main object rotates or transforms.
+The lighting evolves.
+Environmental objects move at different depths.
+The composition gradually reveals the next section.
+Project previews appear naturally within the visual environment.
+Transitions connect sections instead of making them feel like unrelated slides.
+
+Use scroll progress to control selected animation timelines.
+
+Scrolling backward must reverse or restore the appropriate states cleanly.
+
+Do not hijack normal scrolling or trap users in full-screen animations.
+
+Touch and device interaction
+
+On mobile devices:
+
+Replace hover interactions with touch-friendly alternatives.
+Support dragging and tapping where appropriate.
+Use simplified 3D scenes.
+Respect device orientation only when useful and supported.
+Never require motion sensors to navigate the website.
+Avoid excessive battery consumption.
+Signature interaction
+
+Include an interactive object or visual system that represents the developer's creative identity.
+
+For example, create a central 3D object surrounded by interactive project nodes.
+
+Each node represents a different area:
+
+Web development.
+Mobile applications.
+UI/UX design.
+Creative experiments.
+Social-media projects.
+
+When a node is selected, the camera transitions toward it and reveals the corresponding portfolio content.
+
+Provide conventional navigation and accessible project links as alternatives.
+
+This experience should be memorable but must never prevent visitors from reaching the actual portfolio content quickly.
+
+4. Hero Section: The First Three Seconds
+
+The hero section is the most important part of the experience.
+
+Create a cinematic opening composition with:
+
+Large animated name typography.
+A clear professional title.
+A concise positioning statement.
+An interactive 3D centerpiece.
+A subtle animated background.
+A small availability indicator.
+Primary and secondary calls to action.
+A scroll indicator.
+A compact navigation system.
+
+Suggested copy:
+
+KENENI KIDANE
+
+Creative Developer & UI/UX Designer
+
+"Building immersive digital experiences through code, design, and motion."
+
+Primary actions:
+
+Explore My Work.
+Download CV.
+Contact Me.
+
+The name, professional title, and primary call to action must remain readable even while the 3D scene is active.
+
+Hero animation sequence
+Display a brief, tasteful introduction.
+Reveal the main typography using staggered animations.
+Introduce the 3D centerpiece.
+Animate supporting text and action buttons.
+Transition into a subtle idle animation.
+
+Avoid an unnecessarily long preloader.
+
+If assets are not ready, display useful content immediately instead of making visitors wait for decorative effects.
+
+The website must remain usable if WebGL fails to initialize.
+
+5. Navigation and Global Interface
+
+Create a custom navigation system that feels integrated with the visual identity.
+
+Desktop navigation
+
+Include:
+
+Developer logo or monogram.
+Home.
+About.
+Projects.
+Mobile Apps.
+UI Playground.
+Contact.
+Theme toggle.
+
+Use a refined floating navigation bar or a compact translucent interface.
+
+Features:
+
+Active-section indicators.
+Smooth anchor navigation.
+Scroll-aware styling.
+Subtle hover transitions.
+Animated mobile-menu transitions.
+Clear focus states.
+Keyboard navigation.
+Responsive collapse behavior.
+Navigation behavior
+
+The navigation must remain predictable.
+
+Do not introduce excessive delay before opening sections.
+
+Avoid transitions that make users wait before they can click another navigation item.
+
+Support direct URLs, browser history, and standard navigation behavior wherever applicable.
+
+Provide a visible indication of the current section.
+
+6. About Me: An Interactive Developer Profile
+
+Build an About section that combines concise professional information with interactive visual elements.
+
+Include:
+
+Professional introduction.
+Development philosophy.
+Areas of expertise.
+Technical skills.
+Tools and technologies.
+Career interests.
+Project statistics.
+Current learning interests.
+Skill visualization
+
+Create a visually sophisticated skill display.
+
+Possible presentation methods:
+
+Interactive 3D skill cards.
+Layered technology panels.
+Orbiting skill labels.
+Animated skill categories.
+Interactive technology maps.
+
+Group technologies into categories:
+
+Frontend
+
+HTML.
+CSS.
+JavaScript.
+TypeScript.
+React.
+Next.js.
+Tailwind CSS.
+
+Creative Development
+
+Three.js.
+React Three Fiber.
+WebGL.
+GSAP.
+Framer Motion.
+
+Mobile Development
+
+Android development.
+Kotlin or Java, depending on actual project implementation.
+WebView-based applications where applicable.
+
+Design
+
+UI/UX design.
+Responsive interfaces.
+Design systems.
+Motion design.
+Prototyping.
+
+Only present technologies as professional skills when supported by actual experience.
+
+Clearly distinguish technologies used in completed projects from technologies currently being learned.
+
+Statistics
+
+Create animated counters for:
+
+Completed projects.
+Website recreations.
+Mobile applications.
+UI experiments.
+Technologies explored.
+
+Do not fabricate achievements.
+
+Use clearly labeled placeholder values until actual project statistics are supplied.
+
+7. Website Recreation Gallery
+
+Build a flagship portfolio section showcasing at least eight website recreations.
+
+The projects should demonstrate different design challenges and frontend capabilities.
+
+Suggested concepts:
+
+E-commerce storefront.
+Social networking interface.
+Streaming platform.
+Search engine interface.
+AI productivity dashboard.
+Digital news platform.
+SaaS analytics dashboard.
+Premium creative portfolio.
+
+These should be independently implemented projects inspired by familiar design patterns, not unauthorized copies of proprietary branding, source code, or assets.
+
+Project card design
+
+Each project card should include:
+
+Project title.
+Category.
+Brief description.
+Technology stack.
+Custom thumbnail.
+Interactive preview.
+Project status.
+View project action.
+Case-study action.
+Interactive card behavior
+
+When a visitor hovers over a card:
+
+The card responds with a subtle 3D tilt.
+Lighting or gradients respond to pointer position.
+The preview image shifts slightly in depth.
+Supporting information appears with a smooth transition.
+A preview action becomes visible.
+
+When a visitor selects a card:
+
+Open a dedicated case-study route or accessible modal.
+Display project details.
+Show screenshots.
+Present implementation decisions.
+Explain technical challenges.
+Show responsive layouts.
+Include performance considerations.
+Provide a live demonstration link when available.
+Before-and-after comparisons
+
+Implement a draggable comparison slider for selected projects.
+
+Allow visitors to compare an inspiration reference with the independently implemented result.
+
+Do not label a generic placeholder as a real original website screenshot.
+
+Filtering
+
+Provide functional category filters:
+
+All Projects.
+E-commerce.
+Social Media.
+Streaming.
+Search.
+AI.
+News.
+SaaS.
+Portfolio.
+
+Use smooth filtering transitions that preserve keyboard accessibility.
+
+Preview system
+
+Support lightweight previews of projects.
+
+Where possible, use isolated project routes or sandboxed iframes with appropriate restrictions.
+
+Do not automatically load eight heavy interactive applications simultaneously.
+
+Lazy-load project previews and initialize them only when appropriate.
+
+If a project is not implemented yet, display a clear development status rather than a fake live demonstration.
+
+8. Android Applications and APK Showcase
+
+Create a dedicated section for mobile applications.
+
+Use realistic 3D smartphone mockups with polished screen presentations.
+
+Visual features
+Rotating device mockups.
+Layered phone screens.
+Animated screen transitions.
+Scroll-triggered device rotations.
+Multiple application screenshots.
+App feature highlights.
+Platform indicators.
+Download or installation actions.
+Application information
+
+Each project should support:
+
+Application name.
+Description.
+Purpose.
+Key features.
+Technology stack.
+Screenshots.
+Current version.
+Development status.
+Release notes.
+Permissions information where relevant.
+Installation instructions.
+Official download link.
+Optional QR code.
+Interactive phone presentation
+
+When a visitor selects an application:
+
+Bring its device mockup into focus.
+Transition to the relevant screen.
+Reveal application features.
+Display supporting screenshots.
+Provide a clear action for viewing or obtaining the application.
+
+Use touch gestures and buttons on mobile rather than hover-only interactions.
+
+Only display functional download links when the corresponding files or releases actually exist.
+
+Never imply that an APK has been security-verified merely because it appears on the portfolio.
+
+9. Social Media and Digital Projects
+
+Create a visually engaging showcase for social-media work, digital content, and platform-related projects.
+
+Support:
+
+Brand identity projects.
+Content creation.
+Campaigns.
+Social-media page design.
+Social platform integrations.
+Community projects.
+Digital marketing experiments.
+Interface
+
+Use a responsive grid or editorial layout.
+
+Include:
+
+Project thumbnails.
+Platform identifiers.
+Project descriptions.
+Campaign objectives.
+Content previews.
+Relevant metrics.
+External links.
+Interactive features
+Animated card reveals.
+Content carousels.
+Hover previews.
+Expandable case studies.
+Filterable categories.
+Optional live-feed integrations.
+
+Only display real engagement metrics when reliable data is available.
+
+If live integrations are not configured, use clearly labeled sample content rather than pretending the feed is live.
+
+Do not expose API keys or private account information in frontend code.
+
+10. UI/UX Design Laboratory
+
+Create a dedicated interactive design playground that proves the developer understands design systems, not merely attractive screenshots.
+
+Visitors should be able to experiment with real interface components.
+
+Customization controls
+
+Allow users to change:
+
+Light or dark theme.
+Accent color.
+Border radius.
+Typography scale.
+Interface density.
+Shadow intensity.
+Animation intensity.
+Component spacing.
+
+Update the preview immediately as controls change.
+
+Interactive component library
+
+Include:
+
+Buttons.
+Cards.
+Navigation bars.
+Modals.
+Dropdowns.
+Tooltips.
+Form fields.
+Toggles.
+Tabs.
+Accordions.
+Loaders.
+Toast notifications.
+Progress indicators.
+Responsive tables.
+
+Every component should demonstrate appropriate interaction states:
+
+Default.
+Hover.
+Focus.
+Active.
+Disabled.
+Loading.
+Success.
+Error.
+Design system information
+
+Show:
+
+Color tokens.
+Typography scales.
+Spacing rules.
+Border-radius tokens.
+Elevation levels.
+Motion timing.
+Component variants.
+
+Provide copy-to-clipboard functionality for selected design tokens or CSS variables.
+
+This playground must work as a real interactive interface, not just a visual illustration.
+
+11. Advanced Motion Design
+
+Motion design is a major part of the website's identity.
+
+Use animation to create hierarchy, feedback, spatial continuity, and storytelling.
+
+Recommended tools
+GSAP for complex timelines and scroll-driven sequences.
+Framer Motion or Motion for React for component transitions and interface animation.
+React Three Fiber for 3D scenes.
+Three.js for custom rendering and scene logic.
+Lenis only when its smooth-scrolling behavior is justified and does not interfere with accessibility or browser navigation.
+
+Choose a consistent motion architecture rather than layering several animation libraries without a clear reason.
+
+Animation categories
+
+Typography
+
+Staggered character reveals.
+Masked line transitions.
+Subtle text displacement.
+Scroll-triggered heading reveals.
+
+Interface
+
+Magnetic buttons.
+Animated borders.
+Interactive toggles.
+Smooth dropdowns.
+Loading states.
+Button press feedback.
+Toast notifications.
+
+3D
+
+Camera transitions.
+Object rotations.
+Material changes.
+Depth-based parallax.
+Controlled particle movement.
+Pointer-responsive lighting.
+
+Page transitions
+
+Shared-element transitions where practical.
+Smooth content reveals.
+Brief transition overlays.
+Consistent navigation feedback.
+
+Scroll
+
+Progressive scene changes.
+Pinned visual sequences where justified.
+Layered parallax.
+Project reveals.
+Timeline-based transformations.
+Motion quality rules
+Avoid animating layout properties when transforms or opacity can achieve the same effect.
+Do not trigger expensive React renders for every pointer movement.
+Avoid large numbers of continuously animated objects.
+Keep transitions interruptible.
+Clean up animation listeners and timelines when components unmount.
+Prevent animation state from becoming inconsistent after navigation.
+Do not make users wait for decorative transitions.
+Respect reduced-motion preferences.
+
+Animations should feel precise, smooth, and intentional rather than excessively elastic or chaotic.
+
+12. 3D Rendering and Visual Effects
+
+Use genuine 3D where it improves the experience.
+
+Three-dimensional elements
+
+Consider:
+
+A central interactive object.
+3D project cards.
+Smartphone mockups.
+Floating interface panels.
+Geometric sculptures.
+Procedural environments.
+Depth-based transitions.
+Interactive scene navigation.
+Lighting and materials
+
+Use:
+
+Directional lighting.
+Ambient lighting.
+Carefully controlled emissive materials.
+Environment maps where beneficial.
+Selective reflections.
+Translucent materials.
+Subtle atmospheric effects.
+
+Use expensive effects, such as bloom, depth of field, and multiple post-processing passes, selectively.
+
+Do not apply post-processing to every scene simply because the library supports it.
+
+Performance requirements
+Use compressed 3D assets where appropriate.
+Prefer efficient geometry.
+Reuse materials and objects.
+Limit draw calls.
+Use instancing for repeated objects.
+Dispose of GPU resources correctly.
+Pause unnecessary rendering when the scene is not visible.
+Use adaptive device-pixel ratios.
+Reduce particle counts on weaker devices.
+Avoid large uncompressed textures.
+Prevent memory leaks during navigation.
+
+If WebGL is unavailable, provide a polished CSS-based or static visual fallback.
+
+The site must remain functional without 3D rendering.
+
+13. Responsiveness Across Every Screen
+
+Use a mobile-first approach.
+
+Support:
+
+Small smartphones.
+Large smartphones.
+Tablets.
+Laptops.
+Desktop monitors.
+Ultrawide displays.
+Large presentation screens.
+Smart-TV browsers where supported.
+Mobile
+Simplify the 3D environment.
+Use touch-friendly interaction targets.
+Keep text readable.
+Avoid horizontal overflow.
+Replace cursor-only effects with touch alternatives.
+Use compact navigation.
+Avoid oversized animations that block content.
+Support portrait and landscape layouts.
+Account for safe areas and notches.
+Prevent fixed elements from covering important controls.
+Tablet
+Adapt project grids.
+Balance touch interaction and visual depth.
+Use intermediate 3D complexity.
+Preserve comfortable text widths.
+Desktop
+Use richer 3D scenes when supported.
+Add cursor interactions.
+Use multi-column layouts.
+Take advantage of larger visual compositions.
+Ultrawide and TV
+Prevent text and content from stretching across excessively wide lines.
+Use bounded content containers.
+Scale typography carefully.
+Preserve visual balance.
+Support keyboard navigation and directional focus.
+Avoid relying on hover for essential information.
+
+Use CSS Grid, Flexbox, fluid sizing, container queries, and carefully selected breakpoints.
+
+Test actual content at different widths rather than assuming that a responsive framework automatically solves layout problems.
+
+14. Accessibility and Inclusive Interaction
+
+Treat accessibility as a core engineering requirement.
+
+Implement:
+
+Semantic HTML.
+Keyboard-accessible navigation.
+Visible focus indicators.
+Descriptive link and button labels.
+Appropriate ARIA attributes.
+Accessible forms and error messages.
+Sufficient color contrast.
+Meaningful image alternative text.
+Logical heading hierarchy.
+Screen-reader-friendly status announcements.
+Reduced-motion support.
+Reduced-motion mode
+
+When prefers-reduced-motion: reduce is enabled:
+
+Disable unnecessary camera movement.
+Remove large parallax effects.
+Reduce animated transitions.
+Avoid scroll-driven transformations that cause discomfort.
+Keep important content immediately accessible.
+
+Provide an optional in-site motion setting that can further reduce visual effects.
+
+Do not disable necessary interaction feedback.
+
+Input support
+
+The website must support:
+
+Mouse.
+Keyboard.
+Touch.
+Trackpad.
+Compatible remote-control navigation.
+
+Do not create interactions that only work with a mouse.
+
+15. Functional Contact Section
+
+Create a premium contact experience with a functional contact form.
+
+Form fields
+Name.
+Email.
+Project category.
+Budget range, if relevant.
+Message.
+Features
+Floating labels.
+Client-side validation.
+Server-side validation.
+Accessible error messages.
+Submission loading state.
+Success confirmation.
+Failure recovery.
+Spam protection appropriate to the deployment environment.
+
+Use a secure server-side endpoint or a trusted form service.
+
+Never place private API keys, email service secrets, or database credentials in client-side code.
+
+If the backend is not configured, clearly indicate that the form requires setup rather than displaying a fake successful submission.
+
+Contact links
+
+Support:
+
+Email.
+GitHub.
+LinkedIn.
+Instagram.
+YouTube.
+X.
+WhatsApp.
+Other relevant professional profiles.
+
+Use configurable profile URLs and hide links that have not been provided.
+
+Include a copy-email button with visual confirmation.
+
+16. Additional Premium Interactions
+
+Add the following where they improve the experience.
+
+A. Custom pointer system
+
+Create an adaptive pointer interface with states such as:
+
+Default.
+Hover.
+Clickable.
+Drag.
+Project preview.
+
+Use it only on compatible pointer devices.
+
+Keep the native pointer available where custom cursors would interfere with usability.
+
+B. Scroll progress
+
+Show an unobtrusive indicator of overall page progress.
+
+Keep it synchronized with actual document scrolling.
+
+C. Ambient background
+
+Use a subtle combination of gradients, restrained particles, and layered visual textures.
+
+Avoid a constantly moving background that competes with content.
+
+D. Interactive project previews
+
+Allow visitors to inspect selected project interfaces without leaving the portfolio.
+
+Provide direct navigation as an alternative.
+
+E. Theme transition
+
+Animate theme changes carefully.
+
+Prevent text or background colors from flashing incorrectly during initialization.
+
+Persist the visitor's preference locally when appropriate.
+
+F. Easter eggs
+
+Include one or two optional hidden interactions, such as a developer-themed visual transformation or an interactive keyboard shortcut.
+
+These must never be required for navigation or access to portfolio content.
+
+G. Loading states
+
+Create polished skeletons and loading indicators for genuine asynchronous operations.
+
+Avoid artificial loading delays.
+
+H. Empty and error states
+
+Design proper visual states for missing projects, failed previews, unavailable downloads, and contact errors.
+
+17. Technical Architecture
+
+Use the following preferred stack:
+
+Next.js with the App Router.
+TypeScript with strict type checking.
+React.
+Tailwind CSS.
+React Three Fiber.
+Three.js.
+GSAP.
+Motion for React or Framer Motion.
+Lucide icons or another consistent icon library.
+
+Use additional libraries only when they solve a real problem.
+
+Project organization
+
+Organize the project into maintainable modules, such as:
+
+app/ for routes and layouts.
+components/ for reusable interface components.
+components/3d/ for 3D scenes and visual objects.
+components/navigation/ for navigation components.
+components/projects/ for project cards and galleries.
+components/ui/ for reusable interface elements.
+data/ for portfolio content.
+hooks/ for reusable React hooks.
+lib/ for utilities.
+styles/ for global styles and design tokens.
+public/ for static assets.
+
+Adjust this structure where a simpler arrangement is more appropriate.
+
+Engineering requirements
+Use reusable components.
+Separate content from presentation.
+Define TypeScript interfaces for project data.
+Avoid unnecessary global state.
+Lazy-load heavy client-side components.
+Keep server components where appropriate.
+Use client components only when interactivity requires them.
+Avoid hydration mismatches.
+Handle missing assets gracefully.
+Use consistent error handling.
+Prevent memory leaks.
+Maintain a clean browser console.
+Configuration
+
+Store editable portfolio information in a centralized configuration or data layer.
+
+Make it easy to update:
+
+Name.
+Professional title.
+Biography.
+Profile links.
+CV location.
+Project information.
+Project screenshots.
+App download links.
+Skills.
+Contact details.
+
+Do not scatter personal details across dozens of components.
+
+18. SEO, Performance, and Production Quality
+
+Treat the portfolio as a real deployed product.
+
+SEO
+
+Implement:
+
+Page titles.
+Meta descriptions.
+Open Graph metadata.
+Social sharing images.
+Canonical URLs when appropriate.
+Sitemap.
+Robots configuration.
+Descriptive route names.
+Structured data where relevant.
+Performance
+
+Aim for strong Core Web Vitals and fast initial content rendering.
+
+Targets should be measured on representative devices and networks, not merely claimed.
+
+Prioritize:
+
+Largest Contentful Paint of 2.5 seconds or less.
+Interaction to Next Paint of 200 milliseconds or less.
+Cumulative Layout Shift of 0.1 or less.
+
+These are performance goals, not guaranteed results.
+
+Optimization
+Optimize image dimensions and formats.
+Lazy-load below-the-fold images.
+Dynamically import heavy 3D scenes.
+Use efficient font loading.
+Avoid unnecessarily large dependencies.
+Minimize main-thread work.
+Reserve image and video dimensions.
+Avoid autoplaying large videos on mobile.
+Reduce unnecessary client-side JavaScript.
+Monitor WebGL memory use.
+Test production builds.
+Browser support
+
+Target current versions of:
+
+Chrome.
+Edge.
+Firefox.
+Safari.
+Android browsers.
+iOS browsers.
+
+Test smart-TV browsers where practical and document limitations when certain features are unsupported.
+
+Do not promise flawless compatibility with every device without testing.
+
+19. Data, Content, and Project Integrity
+
+Use a clear data model for all projects.
+
+A project may contain:
+
+ID.
+Title.
+Slug.
+Category.
+Description.
+Featured image.
+Gallery.
+Technologies.
+Project status.
+Live URL.
+Repository URL.
+Case-study content.
+Creation date.
+Featured status.
+
+Use realistic sample content during development.
+
+However:
+
+Clearly distinguish sample content from real work.
+Never invent completed projects.
+Never fabricate customer testimonials.
+Never claim unverified statistics.
+Never pretend a nonexistent link works.
+Never claim that a project is deployed when it is not.
+Never expose private credentials.
+Never use unauthorized copyrighted assets.
+
+If the portfolio owner has not supplied certain information, create clearly labeled editable placeholders.
+
+The application should remain easy to customize without requiring changes to its core components.
+
+20. Testing and Quality Assurance
+
+Before declaring the project complete, test the website systematically.
+
+Functional testing
+
+Verify:
+
+Navigation links.
+Project filtering.
+Case-study routes.
+Project modals.
+Theme switching.
+Design playground controls.
+CV download.
+Copy-email functionality.
+Contact form validation.
+Mobile menu.
+Keyboard navigation.
+External links.
+Download links.
+Browser back and forward navigation.
+Visual testing
+
+Check:
+
+Text overflow.
+Horizontal scrolling.
+Layout shifts.
+Overlapping controls.
+Inconsistent spacing.
+Broken images.
+Incorrect 3D positioning.
+Mobile safe areas.
+Reduced-motion mode.
+Light and dark themes.
+Performance testing
+
+Check:
+
+Initial page load.
+Time until meaningful interaction.
+JavaScript bundle size.
+Image loading.
+Frame rate during major animations.
+WebGL fallback behavior.
+Memory usage.
+Mobile performance.
+Accessibility testing
+
+Check keyboard-only operation, focus visibility, semantic structure, form errors, contrast, and reduced-motion behavior.
+
+Use automated tools as well as manual testing.
+
+Do not mark a requirement complete merely because code for it exists. Verify that the feature actually works.
+
+21. Implementation Workflow
+
+Build the project in a deliberate sequence.
+
+Do not generate a large collection of disconnected components and assume the finished site will somehow organize itself.
+
+Phase 1: Foundation
+Inspect the existing project, if one exists.
+Confirm the installed framework and dependencies.
+Establish the visual design system.
+Configure routes and reusable components.
+Create responsive layouts.
+Build navigation and the main page structure.
+Phase 2: Core Experience
+Implement the hero.
+Create the signature 3D scene.
+Build the About section.
+Implement section navigation and scroll behavior.
+Establish the animation system.
+Phase 3: Portfolio Content
+Build the website recreation gallery.
+Create project detail pages.
+Build the mobile application showcase.
+Implement social-media projects.
+Add project filtering and previews.
+Phase 4: Interactive Design System
+Build the UI playground.
+Implement working theme controls.
+Add component variants.
+Add copy-to-clipboard interactions.
+Phase 5: Contact and Polish
+Implement the contact form.
+Add CV download functionality.
+Connect genuine external links.
+Implement loading and error states.
+Optimize the responsive experience.
+Phase 6: Optimization and Verification
+Test accessibility.
+Test reduced motion.
+Optimize 3D rendering.
+Test production builds.
+Verify all interactions.
+Resolve console errors.
+Check multiple viewport sizes.
+
+After each phase, verify the result before continuing.
+
+If modifying an existing codebase, preserve working functionality and avoid unnecessary rewrites.
+
+22. Final Deliverables
+
+Provide:
+
+A complete working Next.js application.
+Clean, reusable TypeScript components.
+A cohesive responsive design system.
+A custom interactive 3D hero.
+Smooth and coordinated animation sequences.
+A working project gallery with filtering.
+Detailed project case studies.
+A mobile application showcase.
+A social-media portfolio section.
+A functional interactive UI playground.
+A working contact form once its backend is configured.
+A downloadable CV integration.
+Accessibility and reduced-motion support.
+Responsive layouts across supported screen sizes.
+Optimized image and 3D asset loading.
+Appropriate SEO metadata.
+A clear README with installation and deployment instructions.
+An .env.example file for any required environment variables.
+A list of features that require external configuration.
+A final testing report documenting verified features and known limitations.
+
+If a feature depends on external credentials, real project assets, or a deployed backend, implement the necessary integration points and document the remaining configuration.
+
+Do not fabricate completion.
+
+23. Final Quality Standard
+
+The finished website should feel like an award-worthy creative developer portfolio.
+
+The hero must be immediately compelling.
+
+The 3D experience must feel intentional and responsive.
+
+The motion must be smooth and consistent.
+
+The UI must demonstrate professional design judgment.
+
+The projects must be easy to explore.
+
+The website must remain usable on mobile devices.
+
+The performance must be measured and optimized.
+
+The code must be maintainable.
+
+The content must be honest.
+
+The result must be a functional website, not a collection of screenshots or an impressive-looking prototype whose buttons do nothing.
+
+Final instruction: Prioritize an exceptional, cohesive user experience over the raw number of effects. Build fewer effects exceptionally well rather than dozens of effects poorly.

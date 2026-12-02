@@ -1,0 +1,126 @@
+import React, { useState } from 'react';
+import { Sun, Moon, Menu, X, MessageCircle } from 'lucide-react';
+
+export interface NavItem {
+  id: string;
+  label: string;
+}
+
+export const NAV_ITEMS: NavItem[] = [
+  { id: 'home', label: 'Home' },
+  { id: 'portfolio', label: 'Portfolio' },
+  { id: 'about', label: 'About Me' },
+  { id: 'resume', label: 'Resume' },
+  { id: 'contact', label: 'Contact' },
+];
+
+interface GlassNavbarProps {
+  activeSection: string;
+  onSelectSection: (id: string) => void;
+  theme: 'dark' | 'light';
+  onToggleTheme: () => void;
+}
+
+export const GlassNavbar: React.FC<GlassNavbarProps> = ({
+  activeSection,
+  onSelectSection,
+  theme,
+  onToggleTheme,
+}) => {
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  const handleLinkClick = (id: string) => {
+    setMobileOpen(false);
+    onSelectSection(id);
+  };
+
+  return (
+    <header className="sticky top-6 z-40 mb-8 lg:mb-10">
+      <div className="glass-nav rounded-full px-3 sm:px-4 h-16 flex items-center justify-between gap-3">
+        {/* Desktop Pill Nav Links */}
+        <nav
+          aria-label="Primary Navigation"
+          className="hidden md:flex items-center gap-1.5"
+        >
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeSection === item.id;
+            return (
+              <a
+                key={item.id}
+                href={`#${item.id}`}
+                onClick={() => handleLinkClick(item.id)}
+                className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-250 whitespace-nowrap shrink-0 border ${
+                  isActive
+                    ? 'border-[#C0EBFF]/30 bg-[#002B4C]/80 text-[#C0EBFF]'
+                    : 'border-transparent text-[#C0EBFF]/70 hover:text-[#F4F4F5]'
+                }`}
+              >
+                {item.label}
+              </a>
+            );
+          })}
+        </nav>
+
+        {/* Mobile Menu Trigger */}
+        <button
+          type="button"
+          onClick={() => setMobileOpen((open) => !open)}
+          aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={mobileOpen}
+          className="md:hidden inline-flex items-center gap-2 px-3.5 h-10 rounded-full border border-[#C0EBFF]/20 bg-[#002B4C]/45 text-sm font-medium text-[#F4F4F5] cursor-pointer"
+        >
+          {mobileOpen ? <X className="w-4 h-4 text-[#F59E71]" /> : <Menu className="w-4 h-4 text-[#C0EBFF]" />}
+          <span>Menu</span>
+        </button>
+
+        {/* Right Controls: Circular Theme Toggle + Pill Summer Orange "Let's Talk" */}
+        <div className="flex items-center gap-2.5 shrink-0 ml-auto">
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={theme === 'dark' ? 'Switch to deep ocean mode' : 'Switch to abyssal dark mode'}
+            title={theme === 'dark' ? 'Switch to deep ocean mode' : 'Switch to abyssal dark mode'}
+            className="w-10 h-10 rounded-full border border-[#C0EBFF]/20 bg-[#002B4C]/45 hover:border-[#F59E71] hover:text-[#F59E71] flex items-center justify-center text-[#C0EBFF] transition-colors cursor-pointer"
+          >
+            {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+          </button>
+
+          <a
+            href="#contact"
+            onClick={() => handleLinkClick('contact')}
+            className="btn-accent-gradient inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap shrink-0"
+          >
+            <span>Let&apos;s Talk</span>
+            <MessageCircle className="w-4 h-4" />
+          </a>
+        </div>
+      </div>
+
+      {/* Mobile Dropdown Drawer */}
+      {mobileOpen && (
+        <nav
+          aria-label="Mobile Navigation"
+          className="md:hidden mt-2.5 glass-nav rounded-[24px] p-3 flex flex-col gap-1 shadow-xl"
+        >
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeSection === item.id;
+            return (
+              <a
+                key={item.id}
+                href={`#${item.id}`}
+                onClick={() => handleLinkClick(item.id)}
+                className={`px-4 py-2.5 rounded-full text-sm font-medium transition-colors ${
+                  isActive
+                    ? 'bg-[#002B4C]/80 text-[#C0EBFF] border border-[#C0EBFF]/25'
+                    : 'text-[#C0EBFF]/75 hover:text-[#F4F4F5]'
+                }`}
+              >
+                {item.label}
+              </a>
+            );
+          })}
+        </nav>
+      )}
+    </header>
+  );
+};
