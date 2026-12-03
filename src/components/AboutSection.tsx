@@ -36,9 +36,11 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
               <p className="text-sm font-semibold text-[#F4F4F5]">
                 {stat.label}
               </p>
-              <p className="text-xs text-[#C0EBFF]/60 mt-1">
-                {stat.placeholderNote}
-              </p>
+              {stat.placeholderNote && (
+                <p className="text-xs text-[#C0EBFF]/60 mt-1">
+                  {stat.placeholderNote}
+                </p>
+              )}
             </div>
           </Reveal>
         ))}
@@ -85,8 +87,13 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
 
             <div>
               <dt className="text-xs text-[#C0EBFF]/60 mb-1">Phone</dt>
-              <dd className="text-sm text-[#C0EBFF]/70 italic">
-                {PROFILE.phonePlaceholder}
+              <dd>
+                <a
+                  href={PROFILE.phoneHref}
+                  className="text-sm sm:text-base font-semibold text-[#C0EBFF] hover:text-[#F59E71] transition-colors"
+                >
+                  {PROFILE.phone}
+                </a>
               </dd>
             </div>
 

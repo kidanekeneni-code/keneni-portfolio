@@ -57,6 +57,23 @@ const ToolIcon: React.FC<{ id: string }> = ({ id }) => {
           <path d="M11 25.5C11 23.5 12.6 22 14.5 22H18V25.5C18 27.4 16.4 29 14.5 29C12.6 29 11 27.4 11 25.5Z" className={strokeClass} strokeWidth="1.8" />
         </svg>
       );
+    case 'cpp':
+      return (
+        <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">
+          <path d="M18 5L29 11.5V24.5L18 31L7 24.5V11.5L18 5Z" className={strokeClass} strokeWidth="2" strokeLinejoin="round" />
+          <path d="M17.5 14C15.2 14 13.5 15.7 13.5 18C13.5 20.3 15.2 22 17.5 22" className={strokeClass} strokeWidth="2" strokeLinecap="round" />
+          <path d="M21 16V20M19 18H23M25 16V20M23 18H27" className="stroke-[#F59E71]" strokeWidth="1.8" strokeLinecap="round" />
+        </svg>
+      );
+    case 'java':
+      return (
+        <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">
+          <path d="M10 17H23V22C23 25.3 20.3 28 17 28H16C12.7 28 10 25.3 10 22V17Z" className={strokeClass} strokeWidth="2" strokeLinejoin="round" />
+          <path d="M23 18.5H25.5C27 18.5 28 19.6 28 21C28 22.4 27 23.5 25.5 23.5H23" className={strokeClass} strokeWidth="2" strokeLinecap="round" />
+          <path d="M14 13C14 11.5 15.5 11.5 15.5 10M18.5 13C18.5 11.5 20 11.5 20 10" className="stroke-[#F59E71]" strokeWidth="1.8" strokeLinecap="round" />
+          <line x1="9" y1="30.5" x2="25" y2="30.5" className={strokeClass} strokeWidth="2" strokeLinecap="round" />
+        </svg>
+      );
     default:
       return (
         <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">
@@ -99,9 +116,11 @@ export const ResumeSection: React.FC = () => {
                   <p className="text-sm font-medium text-[#F59E71]">
                     {row.period}
                   </p>
-                  <p className="text-xs text-[#C0EBFF]/55 mt-1">
-                    {row.placeholderLabel}
-                  </p>
+                  {row.placeholderLabel && (
+                    <p className="text-xs text-[#C0EBFF]/55 mt-1">
+                      {row.placeholderLabel}
+                    </p>
+                  )}
                 </div>
 
                 <div className="md:col-span-4">
@@ -125,14 +144,9 @@ export const ResumeSection: React.FC = () => {
       {/* Work Experience Table */}
       <Reveal delayMs={110}>
         <div className="mb-16">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
-            <h3 className="font-display-syne text-xl sm:text-2xl font-bold text-[#F4F4F5]">
-              Work experience
-            </h3>
-            <p className="text-xs text-[#C0EBFF]/60">
-              Placeholder rows — awaiting confirmed history
-            </p>
-          </div>
+          <h3 className="font-display-syne text-xl sm:text-2xl font-bold text-[#F4F4F5] mb-5">
+            Work experience
+          </h3>
 
           <div className="border-t border-[#C0EBFF]/18">
             {EXPERIENCE_ROWS.map((row) => (
@@ -144,9 +158,11 @@ export const ResumeSection: React.FC = () => {
                   <p className="text-sm font-medium text-[#F59E71]">
                     {row.period}
                   </p>
-                  <p className="text-xs text-[#C0EBFF]/55 mt-1">
-                    {row.placeholderLabel}
-                  </p>
+                  {row.placeholderLabel && (
+                    <p className="text-xs text-[#C0EBFF]/55 mt-1">
+                      {row.placeholderLabel}
+                    </p>
+                  )}
                 </div>
 
                 <div className="md:col-span-4">

@@ -61,7 +61,7 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onOpen
               transform: transitioning ? 'translateX(12px)' : 'translateX(0)',
             }}
           >
-            {/* Header Row: Generic Avatar, Name/Role, Placeholder Label */}
+            {/* Header Row: Avatar, Name/Role */}
             <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
               <div className="flex items-center gap-4">
                 <div
@@ -82,9 +82,11 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onOpen
                 </div>
               </div>
 
-              <span className="px-3 py-1 rounded-full text-xs font-medium border border-[#C0EBFF]/18 bg-[#002B4C]/45 text-[#C0EBFF]">
-                {current.placeholderLabel}
-              </span>
+              {current.placeholderLabel && (
+                <span className="px-3 py-1 rounded-full text-xs font-medium border border-[#C0EBFF]/18 bg-[#002B4C]/45 text-[#C0EBFF]">
+                  {current.placeholderLabel}
+                </span>
+              )}
             </div>
 
             {/* 5-Star Rating Icons */}
@@ -102,19 +104,25 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onOpen
             </div>
 
             {/* Quote Text */}
-            <blockquote className="text-base sm:text-lg text-[#F4F4F5] leading-relaxed mb-7 max-w-3xl">
+            <blockquote
+              className={`text-base sm:text-lg text-[#F4F4F5] leading-relaxed max-w-3xl ${
+                current.projectId && current.projectLabel ? 'mb-7' : ''
+              }`}
+            >
               &ldquo;{current.quote}&rdquo;
             </blockquote>
 
-            {/* Interactive Project Page -> Link */}
-            <button
-              type="button"
-              onClick={handleOpenProjectPage}
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#F59E71] hover:text-[#C0EBFF] transition-colors cursor-pointer"
-            >
-              <span>Project Page ({current.projectLabel})</span>
-              <ArrowRight className="w-4 h-4" />
-            </button>
+            {/* Optional Interactive Project Page -> Link */}
+            {current.projectId && current.projectLabel && (
+              <button
+                type="button"
+                onClick={handleOpenProjectPage}
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#F59E71] hover:text-[#C0EBFF] transition-colors cursor-pointer"
+              >
+                <span>Project Page ({current.projectLabel})</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            )}
           </div>
         </div>
 

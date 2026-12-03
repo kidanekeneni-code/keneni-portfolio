@@ -203,9 +203,12 @@ export const ContactSection: React.FC = () => {
             <p className="text-xs font-medium text-[#C0EBFF]/60 mb-1.5">
               Phone
             </p>
-            <p className="text-sm text-[#C0EBFF]/70 italic">
-              {PROFILE.phonePlaceholder}
-            </p>
+            <a
+              href={PROFILE.phoneHref}
+              className="text-sm font-semibold text-[#C0EBFF] hover:text-[#F59E71] transition-colors"
+            >
+              {PROFILE.phone}
+            </a>
           </div>
 
           <div>
@@ -233,7 +236,14 @@ export const ContactSection: React.FC = () => {
               GitHub: {PROFILE.githubHandle}
             </a>
             <span aria-hidden="true" className="text-[#56565F]">·</span>
-            <span>LinkedIn: {PROFILE.linkedinPlaceholder}</span>
+            <a
+              href={PROFILE.linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#F59E71] transition-colors"
+            >
+              LinkedIn: Keneni Kidane
+            </a>
           </div>
 
           <p className="text-[#C0EBFF]/55">&copy; {new Date().getFullYear()} {PROFILE.name} · Placeholder draft</p>

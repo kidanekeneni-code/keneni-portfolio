@@ -50,9 +50,9 @@ export interface TestimonialItem {
   initials: string;
   clientName: string;
   clientRole: string;
-  placeholderLabel: string;
+  placeholderLabel?: string;
   rating: number;
   quote: string;
-  projectId: string;
-  projectLabel: string;
+  projectId?: string;
+  projectLabel?: string;
 }

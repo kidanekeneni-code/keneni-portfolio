@@ -10,20 +10,26 @@ import {
 export const PROFILE = {
   name: 'Keneni Kidane',
   initials: 'KK',
+  profilePhoto: '/keneni-profile.jpg',
   specialization: '3D Creative Developer & UI/UX Designer',
   location: 'Addis Ababa, Ethiopia',
   school: 'Haramaya University',
   heroIntro:
-    'Computer Science student at Haramaya University in Addis Ababa, Ethiopia — building responsive web applications, interactive 3D interfaces, and refined UI/UX systems.',
+    "I'm Keneni Kidane, a Computer Science student at Haramaya University based in Addis Ababa, Ethiopia. I'm a 3D Creative Developer and UI/UX Designer passionate about building interactive digital experiences, modern websites, and practical applications that combine creativity, technology, and thoughtful design.",
   aboutParagraphs: [
-    'Keneni Kidane is a Computer Science student at Haramaya University based in Addis Ababa, Ethiopia, focused on blending modern frontend engineering with clean, human-centered visual craft.',
-    'This biography is a structured placeholder draft — Keneni can easily customize these paragraphs later with his personal story, creative process, and confirmed milestones.',
+    "I'm Keneni Kidane, a Computer Science student at Haramaya University, based in Addis Ababa, Ethiopia. I am a 3D Creative Developer and UI/UX Designer interested in the intersection of technology, creativity, and digital experiences.",
+    'I enjoy turning ideas into functional digital products. My interests include frontend development, interactive 3D experiences, user interface design, application development, and exploring how emerging technologies can solve everyday problems. I believe good digital products should not only look impressive but also be practical, accessible, and enjoyable to use.',
+    'Throughout my learning journey, I have explored different ideas and started building projects across several areas. ForgePlate is my 3D Hardware Design Studio, which is already live. Mengistu Dealer is a real estate and vehicle marketplace designed to connect people with property and vehicle listings. OromoLyrics focuses on making Afaan Oromoo lyrics more accessible through a digital music experience.',
+    'Other projects I have explored include Focus, an academic productivity application; Biftu Music Centre, a website concept for a music and training centre; and Personal Finance Analyzer, an offline-first application concept for managing income, expenses, and personal budgets.',
+    'I work with modern development tools and AI-assisted workflows to experiment, learn, design, and bring ideas to life. Each project gives me an opportunity to improve my technical skills, explore new approaches, and understand how technology can serve different needs.',
+    'I am continuously learning, building, and challenging myself to become a better developer and designer. My long-term goal is to create meaningful digital products that combine strong engineering, thoughtful design, and creative thinking.',
   ],
   email: 'Kidanekeneni@gmail.com',
+  phone: '+251935054848',
+  phoneHref: 'tel:+251935054848',
   githubHandle: 'kidanekeneni-code',
   githubUrl: 'https://github.com/kidanekeneni-code',
-  linkedinPlaceholder: 'Add your LinkedIn link here',
-  phonePlaceholder: 'Add your phone number here (Placeholder)',
+  linkedinUrl: 'https://www.linkedin.com/in/keneni-kidane-74883536b',
 };
 
 export const PROJECTS: ProjectItem[] = [
@@ -91,22 +97,22 @@ export const PROJECTS: ProjectItem[] = [
 
 export const ABOUT_STATS: StatItem[] = [
   {
-    id: 'stat-clients',
-    value: '40+',
-    label: 'Happy clients',
-    placeholderNote: 'Placeholder metric',
+    id: 'stat-projects',
+    value: '20+',
+    label: 'Projects',
+    placeholderNote: '',
   },
   {
     id: 'stat-years',
     value: '2+',
-    label: 'Years of experience',
-    placeholderNote: 'Placeholder metric',
+    label: 'Years',
+    placeholderNote: '',
   },
   {
-    id: 'stat-projects',
-    value: '50+',
-    label: 'Projects done',
-    placeholderNote: 'Placeholder metric',
+    id: 'stat-clients',
+    value: '20+',
+    label: 'Happy Clients',
+    placeholderNote: '',
   },
 ];
 
@@ -152,42 +158,23 @@ export const SERVICES: ServiceBentoItem[] = [
 export const EDUCATION_ROWS: ResumeRowItem[] = [
   {
     id: 'edu-haramaya',
-    period: 'Present (Placeholder)',
-    roleOrDegree: 'B.Sc. in Computer Science',
-    institution: 'Haramaya University · Addis Ababa, Ethiopia',
-    description:
-      'Computer Science student focusing on web engineering, algorithms, and human-centered UI/UX design. Placeholder details to confirm.',
-    placeholderLabel: 'Placeholder — to confirm',
+    period: '3rd Year',
+    roleOrDegree: 'B.Sc. Computer Science',
+    institution: 'Haramaya University',
+    description: 'Currently studying',
+    placeholderLabel: '',
   },
 ];
 
 export const EXPERIENCE_ROWS: ResumeRowItem[] = [
   {
-    id: 'exp-1',
-    period: 'Year — Placeholder',
-    roleOrDegree: 'Creative Web Developer',
-    institution: 'Independent Projects (Placeholder)',
+    id: 'exp-mengistu',
+    period: '2026',
+    roleOrDegree: 'Web Developer / Website Builder',
+    institution: 'Mengistu Dealer website · for Mengistu',
     description:
-      'Placeholder entry reserved for independent web apps, interactive prototypes, and frontend delivery once real dates are confirmed.',
-    placeholderLabel: 'Placeholder',
-  },
-  {
-    id: 'exp-2',
-    period: 'Year — Placeholder',
-    roleOrDegree: 'UI/UX & Frontend Collaborator',
-    institution: 'Studio / Team (Placeholder)',
-    description:
-      'Placeholder entry reserved for interface design systems, responsive implementations, or internship milestones.',
-    placeholderLabel: 'Placeholder',
-  },
-  {
-    id: 'exp-3',
-    period: 'Year — Placeholder',
-    roleOrDegree: 'Student Tech & Design Work',
-    institution: 'Campus / Community (Placeholder)',
-    description:
-      'Placeholder entry reserved for university projects, open-source contributions, or freelance engagements.',
-    placeholderLabel: 'Placeholder',
+      'Building the Mengistu Dealer website for Mengistu — currently working on it, almost finished.',
+    placeholderLabel: '',
   },
 ];
 
@@ -199,55 +186,36 @@ export const TOOLS_GRID: ToolCardItem[] = [
   { id: 'tailwind', name: 'Tailwind', category: 'Framework' },
   { id: 'figma', name: 'Figma', category: 'Design' },
   { id: 'git', name: 'Git', category: 'Version Control' },
+  { id: 'cpp', name: 'C++', category: 'Language' },
+  { id: 'java', name: 'Java', category: 'Language' },
 ];
 
 export const TESTIMONIALS: TestimonialItem[] = [
   {
-    id: 'test-1',
-    initials: 'P1',
-    clientName: 'Placeholder Client 01',
-    clientRole: 'Role / Organization — Placeholder',
-    placeholderLabel: 'Placeholder testimonial',
+    id: 'test-lemi-dawit',
+    initials: 'LD',
+    clientName: 'Lemi Dawit',
+    clientRole: '3rd year Software Engineering student',
     rating: 5,
     quote:
-      'Placeholder review — replace with real client feedback describing Keneni’s clean design sensibility, responsiveness, and dependable communication.',
-    projectId: 'forgeplate',
-    projectLabel: 'ForgePlate',
+      'Keneni is great at managing a project, coding, and finishing on time. Working with him is easy and clear.',
   },
   {
-    id: 'test-2',
-    initials: 'P2',
-    clientName: 'Placeholder Client 02',
-    clientRole: 'Role / Organization — Placeholder',
-    placeholderLabel: 'Placeholder testimonial',
+    id: 'test-ebsa-gamechisa',
+    initials: 'EG',
+    clientName: 'Ebsa Gamechisa',
+    clientRole: 'Project Manager, 3+ years experience in Computer Science',
     rating: 5,
     quote:
-      'Placeholder review — space reserved for a confirmed collaborator quote highlighting attention to detail and modern frontend execution.',
-    projectId: 'oromo-lyrics',
-    projectLabel: 'Oromo Lyrics',
+      'Keneni manages work well, codes cleanly, and finishes on time. He is reliable and easy to work with.',
   },
   {
-    id: 'test-3',
-    initials: 'P3',
-    clientName: 'Placeholder Client 03',
-    clientRole: 'Role / Organization — Placeholder',
-    placeholderLabel: 'Placeholder testimonial',
+    id: 'test-mangistu',
+    initials: 'M',
+    clientName: 'Mangistu',
+    clientRole: 'Client, broker, Keneni built his website (Mengistu Dealer)',
     rating: 5,
     quote:
-      'Placeholder review — replace with verified feedback about building clear, focused user experiences that perform smoothly on mobile and desktop.',
-    projectId: 'focus',
-    projectLabel: 'Focus',
-  },
-  {
-    id: 'test-4',
-    initials: 'P4',
-    clientName: 'Placeholder Client 04',
-    clientRole: 'Role / Organization — Placeholder',
-    placeholderLabel: 'Placeholder testimonial',
-    rating: 5,
-    quote:
-      'Placeholder review — space reserved for an authentic testimonial from a confirmed client or teammate once Keneni shares real quotes.',
-    projectId: 'biftu-music-centre',
-    projectLabel: 'Biftu Music Centre',
+      'Keneni built my website for Mengistu Dealer. He managed the work well, coded it well, and finished on time.',
   },
 ];
