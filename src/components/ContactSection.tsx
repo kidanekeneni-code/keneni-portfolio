@@ -3,6 +3,7 @@ import { Send, CheckCircle2 } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import { EyebrowBadge } from './EyebrowBadge';
 import { Reveal } from './Reveal';
+import { WhatsAppIcon, TelegramIcon } from './SocialIcons';
 
 export const ContactSection: React.FC = () => {
   const [name, setName] = useState('');
@@ -187,9 +188,9 @@ export const ContactSection: React.FC = () => {
         )}
       </Reveal>
 
-      {/* Clean Footer separated by subtle top border with 3-column contact strip */}
+      {/* Clean Footer separated by subtle top border with contact strip */}
       <footer className="pt-10 border-t border-[#C0EBFF]/15">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 pb-8">
           <div>
             <p className="text-xs font-medium text-[#C0EBFF]/60 mb-1.5">
               Location
@@ -220,6 +221,48 @@ export const ContactSection: React.FC = () => {
               className="text-sm font-semibold text-[#C0EBFF] hover:text-[#F59E71] transition-colors break-all"
             >
               {PROFILE.email}
+            </a>
+          </div>
+
+          <div>
+            <p className="text-xs font-medium text-[#C0EBFF]/60 mb-1.5">
+              WhatsApp
+            </p>
+            <a
+              href={PROFILE.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#C0EBFF] hover:text-[#F59E71] transition-colors group"
+            >
+              <span
+                aria-hidden="true"
+                className="w-7 h-7 rounded-full border border-[#C0EBFF]/20 bg-[#002B4C]/65 group-hover:border-[#F59E71] group-hover:text-[#F59E71] flex items-center justify-center text-[#F59E71] transition-colors shrink-0"
+              >
+                <WhatsAppIcon className="w-3.5 h-3.5" />
+              </span>
+              <span>{PROFILE.whatsappNumber}</span>
+            </a>
+          </div>
+
+          <div>
+            <p className="text-xs font-medium text-[#C0EBFF]/60 mb-1.5">
+              Telegram
+            </p>
+            <a
+              href={PROFILE.telegramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Telegram"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#C0EBFF] hover:text-[#F59E71] transition-colors group"
+            >
+              <span
+                aria-hidden="true"
+                className="w-7 h-7 rounded-full border border-[#C0EBFF]/20 bg-[#002B4C]/65 group-hover:border-[#F59E71] group-hover:text-[#F59E71] flex items-center justify-center text-[#F59E71] transition-colors shrink-0"
+              >
+                <TelegramIcon className="w-3.5 h-3.5" />
+              </span>
+              <span>{PROFILE.telegramHandle}</span>
             </a>
           </div>
         </div>

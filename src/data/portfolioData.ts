@@ -30,6 +30,10 @@ export const PROFILE = {
   githubHandle: 'kidanekeneni-code',
   githubUrl: 'https://github.com/kidanekeneni-code',
   linkedinUrl: 'https://www.linkedin.com/in/keneni-kidane-74883536b',
+  whatsappNumber: '+251935054848',
+  whatsappUrl: 'https://wa.me/251935054848',
+  telegramHandle: '@Keneniki',
+  telegramUrl: 'https://t.me/Keneniki',
 };
 
 export const PROJECTS: ProjectItem[] = [

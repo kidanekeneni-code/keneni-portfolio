@@ -1,6 +1,7 @@
 import React from 'react';
 import { Github, Mail, Globe, Linkedin, Phone } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
+import { WhatsAppIcon, TelegramIcon } from './SocialIcons';
 
 export const ProfileCard: React.FC = () => {
   return (
@@ -58,7 +59,7 @@ export const ProfileCard: React.FC = () => {
         </figure>
 
         {/* Stacked Metadata Pairs */}
-        <div className="space-y-3.5">
+        <div className="space-y-3">
           <div>
             <p className="text-xs text-[#C0EBFF]/65 mb-0.5">Specialization:</p>
             <p className="text-sm font-semibold text-[#F4F4F5] leading-snug">
@@ -82,17 +83,47 @@ export const ProfileCard: React.FC = () => {
               {PROFILE.phone}
             </a>
           </div>
+
+          <div className="grid grid-cols-2 gap-3 pt-0.5">
+            <div>
+              <p className="text-xs text-[#C0EBFF]/65 mb-0.5">WhatsApp:</p>
+              <a
+                href={PROFILE.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat with Keneni Kidane on WhatsApp"
+                className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-semibold text-[#C0EBFF] hover:text-[#F59E71] transition-colors group"
+              >
+                <WhatsAppIcon className="w-3.5 h-3.5 shrink-0 text-[#F59E71] group-hover:text-[#F59E71]" />
+                <span className="truncate">{PROFILE.whatsappNumber}</span>
+              </a>
+            </div>
+
+            <div>
+              <p className="text-xs text-[#C0EBFF]/65 mb-0.5">Telegram:</p>
+              <a
+                href={PROFILE.telegramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Message Keneni Kidane on Telegram"
+                className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-semibold text-[#C0EBFF] hover:text-[#F59E71] transition-colors group"
+              >
+                <TelegramIcon className="w-3.5 h-3.5 shrink-0 text-[#F59E71] group-hover:text-[#F59E71]" />
+                <span className="truncate">{PROFILE.telegramHandle}</span>
+              </a>
+            </div>
+          </div>
         </div>
 
-        {/* Row of 5 Circular Outline Social Buttons (42px x 42px) */}
-        <div className="flex items-center justify-between gap-2">
+        {/* Row of Circular Outline Social Buttons */}
+        <div className="flex items-center justify-between gap-1 sm:gap-1.5">
           <a
             href={PROFILE.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub profile"
             title={`GitHub: ${PROFILE.githubHandle}`}
-            className="w-[42px] h-[42px] rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
+            className="w-9 h-9 sm:w-[38px] sm:h-[38px] shrink-0 rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
           >
             <Github className="w-4 h-4" />
           </a>
@@ -101,7 +132,7 @@ export const ProfileCard: React.FC = () => {
             href={`mailto:${PROFILE.email}`}
             aria-label="Email Keneni Kidane"
             title={PROFILE.email}
-            className="w-[42px] h-[42px] rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
+            className="w-9 h-9 sm:w-[38px] sm:h-[38px] shrink-0 rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
           >
             <Mail className="w-4 h-4" />
           </a>
@@ -112,7 +143,7 @@ export const ProfileCard: React.FC = () => {
             rel="noopener noreferrer"
             aria-label="ForgePlate live project"
             title="ForgePlate — 3D Hardware Design Studio"
-            className="w-[42px] h-[42px] rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
+            className="w-9 h-9 sm:w-[38px] sm:h-[38px] shrink-0 rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
           >
             <Globe className="w-4 h-4" />
           </a>
@@ -123,7 +154,7 @@ export const ProfileCard: React.FC = () => {
             rel="noopener noreferrer"
             aria-label="LinkedIn profile"
             title="LinkedIn — Keneni Kidane"
-            className="w-[42px] h-[42px] rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
+            className="w-9 h-9 sm:w-[38px] sm:h-[38px] shrink-0 rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
           >
             <Linkedin className="w-4 h-4" />
           </a>
@@ -132,9 +163,31 @@ export const ProfileCard: React.FC = () => {
             href={PROFILE.phoneHref}
             aria-label="Call Keneni Kidane"
             title={PROFILE.phone}
-            className="w-[42px] h-[42px] rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
+            className="w-9 h-9 sm:w-[38px] sm:h-[38px] shrink-0 rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
           >
             <Phone className="w-4 h-4" />
+          </a>
+
+          <a
+            href={PROFILE.whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+            title={`WhatsApp: ${PROFILE.whatsappNumber}`}
+            className="w-9 h-9 sm:w-[38px] sm:h-[38px] shrink-0 rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
+          >
+            <WhatsAppIcon className="w-4 h-4" />
+          </a>
+
+          <a
+            href={PROFILE.telegramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Telegram"
+            title={`Telegram: ${PROFILE.telegramHandle}`}
+            className="w-9 h-9 sm:w-[38px] sm:h-[38px] shrink-0 rounded-full border border-[#C0EBFF]/18 bg-[#0A0A0A]/60 hover:border-[#F59E71] hover:text-[#F59E71] hover:-translate-y-0.5 flex items-center justify-center text-[#C0EBFF] transition-all duration-250"
+          >
+            <TelegramIcon className="w-4 h-4" />
           </a>
         </div>
 
