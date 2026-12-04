@@ -45,7 +45,7 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="scroll-mt-28 pt-20 lg:pt-24 pb-12">
+    <section id="contact" className="scroll-mt-32 pt-20 lg:pt-24 pb-12">
       <Reveal>
         <EyebrowBadge label="Contact" />
         <h2

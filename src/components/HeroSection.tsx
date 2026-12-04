@@ -8,7 +8,7 @@ export const HeroSection: React.FC = () => {
   return (
     <section
       id="home"
-      className="scroll-mt-28 min-h-[calc(100vh-116px)] flex flex-col justify-between pt-4 pb-16 lg:pb-20"
+      className="scroll-mt-32 min-h-[calc(100vh-116px)] flex flex-col justify-between pt-4 pb-16 lg:pb-20"
     >
       <Reveal className="my-auto pt-4 lg:pt-8">
         <EyebrowBadge label="Let's meet" />

@@ -226,7 +226,7 @@ interface PortfolioSectionProps {
 
 export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenProject }) => {
   return (
-    <section id="portfolio" className="scroll-mt-28 py-20 lg:py-24">
+    <section id="portfolio" className="scroll-mt-32 py-20 lg:py-24">
       <Reveal>
         <EyebrowBadge label="Portfolio" />
         <h2
@@ -247,9 +247,9 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenProjec
                 type="button"
                 onClick={() => onOpenProject(project)}
                 aria-label={`Open ${project.title} project details`}
-                className="group relative w-full text-left rounded-[28px] overflow-hidden border border-[#C0EBFF]/18 hover:border-[#F59E71]/70 aspect-[4/3.6] bg-[#0A0A0A] transition-all duration-250 hover:-translate-y-0.5 cursor-pointer block"
+                className="bento-card bento-card-lift group relative w-full text-left rounded-[28px] overflow-hidden border border-[#C0EBFF]/18 hover:border-[#F59E71]/70 aspect-[4/3.6] bg-[#0A0A0A] cursor-pointer block"
               >
-                {/* Artwork with 400ms cubic-bezier(0.16, 1, 0.3, 1) hover zoom */}
+                {/* Artwork with smooth hover zoom */}
                 <div className="w-full h-full portfolio-zoom">
                   <ProjectArtwork variant={project.artworkVariant} />
                 </div>

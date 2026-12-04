@@ -132,7 +132,7 @@ const ServiceArtwork: React.FC<{ variant: ServiceBentoItem['artworkVariant'] }> 
 
 export const ServicesSection: React.FC = () => {
   return (
-    <section id="services" className="scroll-mt-28 py-20 lg:py-24">
+    <section id="services" className="scroll-mt-32 py-20 lg:py-24">
       <Reveal>
         <EyebrowBadge label="Services" />
         <h2
@@ -147,7 +147,7 @@ export const ServicesSection: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {SERVICES.map((service, idx) => (
           <Reveal key={service.id} delayMs={idx * 80}>
-            <article className="bento-card rounded-[28px] overflow-hidden flex flex-col justify-between h-full">
+            <article className="bento-card bento-card-lift group rounded-[28px] overflow-hidden flex flex-col justify-between h-full">
               <div className="p-6 sm:p-8 pb-4">
                 <h3 className="font-display-syne text-2xl font-bold text-[#F4F4F5] mb-4">
                   {service.title}
@@ -175,8 +175,10 @@ export const ServicesSection: React.FC = () => {
               </div>
 
               {/* Vector / UI Mockup Artwork anchored cleanly at bottom edge */}
-              <div className="pt-2 px-2">
-                <ServiceArtwork variant={service.artworkVariant} />
+              <div className="pt-2 px-2 overflow-hidden">
+                <div className="portfolio-zoom">
+                  <ServiceArtwork variant={service.artworkVariant} />
+                </div>
               </div>
             </article>
           </Reveal>

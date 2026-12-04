@@ -14,7 +14,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
   cvNoticeVisible,
 }) => {
   return (
-    <section id="about" className="scroll-mt-28 py-20 lg:py-24">
+    <section id="about" className="scroll-mt-32 py-20 lg:py-24">
       <Reveal>
         <EyebrowBadge label="About Me" />
         <h2

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ProfileCard } from './components/ProfileCard';
 import { GlassNavbar } from './components/GlassNavbar';
 import { HeroSection } from './components/HeroSection';
@@ -11,13 +11,22 @@ import { ContactSection } from './components/ContactSection';
 import { ProjectLightbox } from './components/ProjectLightbox';
 import { ProjectItem } from './types/portfolio';
 
-const OBSERVED_SECTION_IDS = ['home', 'portfolio', 'about', 'resume', 'contact'];
+const OBSERVED_SECTION_IDS = [
+  'home',
+  'portfolio',
+  'about',
+  'services',
+  'resume',
+  'testimonials',
+  'contact',
+];
 
 export default function App() {
   const [theme, setTheme] = useState<'dark' | 'light'>('dark');
   const [activeSection, setActiveSection] = useState<string>('home');
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
   const [cvNoticeVisible, setCvNoticeVisible] = useState(false);
+  const clickLockUntilRef = useRef<number>(0);
 
   // Sync Tailwind v4 .dark class on <html>
   useEffect(() => {
@@ -29,32 +38,59 @@ export default function App() {
     }
   }, [theme]);
 
-  // Automatically track active section via IntersectionObserver for glassmorphic navbar pill
+  // Deterministic scroll-spy across all 7 sections (including Services & Testimonials)
   useEffect(() => {
-    const elements = OBSERVED_SECTION_IDS.map((id) => document.getElementById(id)).filter(
-      (el): el is HTMLElement => el !== null
-    );
-    if (elements.length === 0) return;
+    let rafId = 0;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visibleEntries = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+    const updateActiveSection = () => {
+      rafId = 0;
+      if (Date.now() < clickLockUntilRef.current) return;
 
-        if (visibleEntries.length > 0) {
-          setActiveSection(visibleEntries[0].target.id);
-        }
-      },
-      {
-        rootMargin: '-20% 0px -55% 0px',
-        threshold: [0.1, 0.35, 0.6],
+      const scrollBottom = window.scrollY + window.innerHeight;
+      const docHeight = document.documentElement.scrollHeight;
+      if (docHeight - scrollBottom <= 24) {
+        setActiveSection('contact');
+        return;
       }
-    );
 
-    elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+      const anchorLine = 175;
+      let currentId = OBSERVED_SECTION_IDS[0];
+
+      for (const id of OBSERVED_SECTION_IDS) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= anchorLine) {
+          currentId = id;
+        }
+      }
+
+      setActiveSection(currentId);
+    };
+
+    const scheduleUpdate = () => {
+      if (rafId === 0) {
+        rafId = window.requestAnimationFrame(updateActiveSection);
+      }
+    };
+
+    updateActiveSection();
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate, { passive: true });
+
+    return () => {
+      window.removeEventListener('scroll', scheduleUpdate);
+      window.removeEventListener('resize', scheduleUpdate);
+      if (rafId !== 0) {
+        window.cancelAnimationFrame(rafId);
+      }
+    };
   }, []);
+
+  const handleSelectSection = (id: string) => {
+    clickLockUntilRef.current = Date.now() + 650;
+    setActiveSection(id);
+  };
 
   const toggleTheme = () => {
     setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
@@ -71,11 +107,11 @@ export default function App() {
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#050505]"
       >
-        <div className="ambient-orb-ocean absolute -top-40 -right-24 w-[620px] h-[620px] sm:w-[820px] sm:h-[820px] rounded-full" />
-        <div className="ambient-orb-ice absolute top-[22%] -left-40 w-[480px] h-[480px] sm:w-[660px] sm:h-[660px] rounded-full" />
-        <div className="ambient-orb-orange absolute -bottom-44 right-[12%] w-[440px] h-[440px] sm:w-[600px] sm:h-[600px] rounded-full" />
-        {/* Dark ocean-black readability veil so all typography remains crisp */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#050505]/45 via-[#071522]/30 to-[#0A0A0A]/65" />
+        <div className="ambient-orb-ocean absolute -top-32 -right-16 w-[560px] h-[560px] sm:w-[820px] sm:h-[820px] rounded-full" />
+        <div className="ambient-orb-ice absolute top-[20%] -left-24 w-[420px] h-[420px] sm:w-[640px] sm:h-[640px] rounded-full" />
+        <div className="ambient-orb-orange absolute -bottom-32 right-[6%] w-[400px] h-[400px] sm:w-[600px] sm:h-[600px] rounded-full" />
+        {/* Lightened dark ocean-black readability veil so orbs drift visibly while keeping text crisp */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#050505]/24 via-[#071522]/16 to-[#0A0A0A]/38" />
       </div>
 
       {/* Centered Split-Screen Container (max-width 1380px, 24px-32px padding) */}
@@ -87,7 +123,7 @@ export default function App() {
         <div className="flex-1 min-w-0 w-full">
           <GlassNavbar
             activeSection={activeSection}
-            onSelectSection={setActiveSection}
+            onSelectSection={handleSelectSection}
             theme={theme}
             onToggleTheme={toggleTheme}
           />

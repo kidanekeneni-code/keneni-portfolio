@@ -88,7 +88,7 @@ const ToolIcon: React.FC<{ id: string }> = ({ id }) => {
 
 export const ResumeSection: React.FC = () => {
   return (
-    <section id="resume" className="scroll-mt-28 py-20 lg:py-24">
+    <section id="resume" className="scroll-mt-32 py-20 lg:py-24">
       <Reveal>
         <EyebrowBadge label="Resume" />
         <h2
