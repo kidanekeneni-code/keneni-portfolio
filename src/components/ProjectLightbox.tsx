@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { X, ExternalLink } from 'lucide-react';
+import { X, ExternalLink, Code2 } from 'lucide-react';
 import { ProjectItem } from '../types/portfolio';
 import { ProjectArtwork } from './PortfolioSection';
 
@@ -107,7 +107,11 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
               </p>
             ) : (
               <span className="text-sm text-[#C0EBFF]/75">
-                Status: {project.status}
+                Status: {project.status} {project.githubUrl && (
+            <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white/10 px-5 py-3 text-sm font-semibold text-white ring-1 ring-white/20 transition hover:bg-white/20">
+              View on GitHub <Code2 className="h-4 w-4" />
+            </a>
+          )}
               </span>
             )}
 

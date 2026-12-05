@@ -217,6 +217,19 @@ export const ProjectArtwork: React.FC<{ variant: ProjectItem['artworkVariant'] }
           </svg>
         </div>
       );
+    default:
+      return (
+        <div className="relative h-full w-full overflow-hidden bg-[#002B4C]">
+          <div className="absolute inset-0 opacity-25" style={{ background: 'radial-gradient(circle at 30% 20%, #C0EBFF 0%, transparent 45%), radial-gradient(circle at 80% 85%, #F59E71 0%, transparent 45%)' }} />
+          <div className="absolute left-6 top-6 h-10 w-10 rounded-2xl bg-[#C0EBFF]" />
+          <div className="absolute right-6 top-10 h-16 w-16 rounded-full border-2 border-[#F59E71]" />
+          <div className="absolute bottom-6 left-6 right-6 space-y-2">
+            <div className="h-3 w-3/4 rounded-full bg-[#C0EBFF]" />
+            <div className="h-3 w-1/2 rounded-full bg-[#F59E71]" />
+            <div className="h-3 w-2/3 rounded-full bg-white/70" />
+          </div>
+        </div>
+      );
   }
 };
 

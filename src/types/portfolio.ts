@@ -9,9 +9,10 @@ export interface ProjectItem {
   techStack: string[];
   status: 'Live' | 'In Development';
   liveUrl?: string;
+  githubUrl?: string;
   plannedLiveUrl?: string;
   plannedUrlNote?: string;
-  artworkVariant: 'forgeplate' | 'oromo-lyrics' | 'focus' | 'biftu';
+  artworkVariant: 'forgeplate' | 'oromo-lyrics' | 'focus' | 'biftu' | 'mengistu-dealer' | 'personal-finance-analyzer';
 }
 
 export interface StatItem {

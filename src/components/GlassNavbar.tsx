@@ -1,6 +1,5 @@
 import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Sun, Moon, Menu, X, MessageCircle } from 'lucide-react';
-import { AnimatedLogo } from './AnimatedLogo';
 
 export interface NavItem {
   id: string;
@@ -83,17 +82,7 @@ export const GlassNavbar: React.FC<GlassNavbarProps> = ({
     <header className="sticky top-0 z-40 pt-4 sm:pt-5 pb-3 mb-6 lg:mb-8 -mx-2 px-2 sticky-nav-shell">
       <div className="glass-nav rounded-full px-2.5 sm:px-3.5 h-16 flex items-center justify-between gap-2">
         <div className="flex items-center gap-2 min-w-0">
-          {/* Animated Logo linking to Home */}
-          <a
-            href="#home"
-            onClick={() => handleLinkClick('home')}
-            aria-label="Keneni Kidane — Home"
-            title="Keneni Kidane — Home"
-            className="group shrink-0 rounded-2xl focus-visible:outline-2 focus-visible:outline-[#F59E71]"
-          >
-            <AnimatedLogo className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl transition-colors group-hover:border-[#F59E71]" />
-          </a>
-
+          
           {/* Desktop Pill Nav Links with Real Sliding Pill */}
           <nav
             ref={navRef}
