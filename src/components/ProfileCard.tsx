@@ -2,6 +2,7 @@ import React from 'react';
 import { Github, Mail, Globe, Linkedin, Phone } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import { WhatsAppIcon, TelegramIcon } from './SocialIcons';
+import { AnimatedLogo } from './AnimatedLogo';
 
 export const ProfileCard: React.FC = () => {
   return (
@@ -10,30 +11,9 @@ export const ProfileCard: React.FC = () => {
       className="w-full lg:w-[348px] xl:w-[360px] shrink-0 lg:sticky lg:top-6 lg:self-start z-20"
     >
       <div className="bento-card rounded-[28px] p-6 sm:p-7 flex flex-col gap-5">
-        {/* Top Header Row: Minimal geometric logo icon + bold brand name */}
+        {/* Top Header Row: Animated K-swoosh video logo + bold brand name */}
         <a href="#home" className="flex items-center gap-3 group">
-          <span
-            aria-hidden="true"
-            className="w-10 h-10 rounded-xl border border-[#C0EBFF]/20 bg-[#002B4C]/65 flex items-center justify-center shrink-0 transition-colors group-hover:border-[#F59E71]"
-          >
-            <svg viewBox="0 0 28 28" className="w-5 h-5" fill="none">
-              <rect
-                x="4"
-                y="4"
-                width="8"
-                height="20"
-                rx="2.5"
-                className="fill-[#C0EBFF]"
-              />
-              <path
-                d="M15 4L24 14L15 24"
-                strokeWidth="2.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="stroke-[#F59E71]"
-              />
-            </svg>
-          </span>
+          <AnimatedLogo className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl transition-colors group-hover:border-[#F59E71]" />
           <span className="font-display-syne text-xl font-bold tracking-tight text-[#F4F4F5] leading-tight">
             {PROFILE.name}
           </span>

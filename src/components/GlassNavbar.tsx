@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Sun, Moon, Menu, X, MessageCircle } from 'lucide-react';
+import { AnimatedLogo } from './AnimatedLogo';
 
 export interface NavItem {
   id: string;
@@ -81,56 +82,69 @@ export const GlassNavbar: React.FC<GlassNavbarProps> = ({
   return (
     <header className="sticky top-0 z-40 pt-4 sm:pt-5 pb-3 mb-6 lg:mb-8 -mx-2 px-2 sticky-nav-shell">
       <div className="glass-nav rounded-full px-2.5 sm:px-3.5 h-16 flex items-center justify-between gap-2">
-        {/* Desktop Pill Nav Links with Real Sliding Pill */}
-        <nav
-          ref={navRef}
-          aria-label="Primary Navigation"
-          className="relative hidden md:flex lg:hidden xl:flex items-center gap-0.5 xl:gap-1"
-        >
-          <span
-            aria-hidden="true"
-            data-testid="nav-sliding-pill"
-            className="pointer-events-none absolute top-0 bottom-0 left-0 rounded-full border border-[#C0EBFF]/35 bg-[#002B4C]/90 shadow-[0_0_20px_-6px_rgba(192,235,255,0.35)] transition-[transform,width,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
-            style={{
-              transform: `translateX(${pillStyle.left}px)`,
-              width: `${pillStyle.width}px`,
-              opacity: pillStyle.ready ? 1 : 0,
-            }}
-          />
+        <div className="flex items-center gap-2 min-w-0">
+          {/* Animated Logo linking to Home */}
+          <a
+            href="#home"
+            onClick={() => handleLinkClick('home')}
+            aria-label="Keneni Kidane — Home"
+            title="Keneni Kidane — Home"
+            className="group shrink-0 rounded-2xl focus-visible:outline-2 focus-visible:outline-[#F59E71]"
+          >
+            <AnimatedLogo className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl transition-colors group-hover:border-[#F59E71]" />
+          </a>
 
-          {NAV_ITEMS.map((item) => {
-            const isActive = activeSection === item.id;
-            return (
-              <a
-                key={item.id}
-                ref={(el) => {
-                  linkRefs.current[item.id] = el;
-                }}
-                href={`#${item.id}`}
-                onClick={() => handleLinkClick(item.id)}
-                className={`relative z-10 px-2.5 xl:px-3.5 py-2 rounded-full text-xs xl:text-[13px] font-medium transition-colors duration-250 whitespace-nowrap shrink-0 ${
-                  isActive
-                    ? 'text-[#C0EBFF]'
-                    : 'text-[#C0EBFF]/72 hover:text-[#F4F4F5]'
-                }`}
-              >
-                {item.label}
-              </a>
-            );
-          })}
-        </nav>
+          {/* Desktop Pill Nav Links with Real Sliding Pill */}
+          <nav
+            ref={navRef}
+            aria-label="Primary Navigation"
+            className="relative hidden md:flex lg:hidden xl:flex items-center gap-0.5"
+          >
+            <span
+              aria-hidden="true"
+              data-testid="nav-sliding-pill"
+              className="pointer-events-none absolute top-0 bottom-0 left-0 rounded-full border border-[#C0EBFF]/35 bg-[#002B4C]/90 shadow-[0_0_20px_-6px_rgba(192,235,255,0.35)] transition-[transform,width,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
+              style={{
+                transform: `translateX(${pillStyle.left}px)`,
+                width: `${pillStyle.width}px`,
+                opacity: pillStyle.ready ? 1 : 0,
+              }}
+            />
 
-        {/* Compact / Mobile Menu Trigger */}
-        <button
-          type="button"
-          onClick={() => setMobileOpen((open) => !open)}
-          aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          aria-expanded={mobileOpen}
-          className="md:hidden lg:inline-flex xl:hidden inline-flex items-center gap-2 px-3.5 h-10 rounded-full border border-[#C0EBFF]/20 bg-[#002B4C]/55 text-sm font-medium text-[#F4F4F5] cursor-pointer"
-        >
-          {mobileOpen ? <X className="w-4 h-4 text-[#F59E71]" /> : <Menu className="w-4 h-4 text-[#C0EBFF]" />}
-          <span>Menu</span>
-        </button>
+            {NAV_ITEMS.map((item) => {
+              const isActive = activeSection === item.id;
+              return (
+                <a
+                  key={item.id}
+                  ref={(el) => {
+                    linkRefs.current[item.id] = el;
+                  }}
+                  href={`#${item.id}`}
+                  onClick={() => handleLinkClick(item.id)}
+                  className={`relative z-10 px-2.5 xl:px-3 2xl:px-3.5 py-2 rounded-full text-xs xl:text-[13px] font-medium transition-colors duration-250 whitespace-nowrap shrink-0 ${
+                    isActive
+                      ? 'text-[#C0EBFF]'
+                      : 'text-[#C0EBFF]/72 hover:text-[#F4F4F5]'
+                  }`}
+                >
+                  {item.label}
+                </a>
+              );
+            })}
+          </nav>
+
+          {/* Compact / Mobile Menu Trigger */}
+          <button
+            type="button"
+            onClick={() => setMobileOpen((open) => !open)}
+            aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={mobileOpen}
+            className="md:hidden lg:inline-flex xl:hidden inline-flex items-center gap-1.5 px-3 h-10 rounded-full border border-[#C0EBFF]/20 bg-[#002B4C]/55 text-sm font-medium text-[#F4F4F5] cursor-pointer shrink-0"
+          >
+            {mobileOpen ? <X className="w-4 h-4 text-[#F59E71]" /> : <Menu className="w-4 h-4 text-[#C0EBFF]" />}
+            <span>Menu</span>
+          </button>
+        </div>
 
         {/* Right Controls: Circular Theme Toggle + Pill Summer Orange "Let's Talk" */}
         <div className="flex items-center gap-2 shrink-0 ml-auto">
