@@ -12,6 +12,8 @@ export interface ProjectItem {
   githubUrl?: string;
   plannedLiveUrl?: string;
   plannedUrlNote?: string;
+  imageSrc: string;
+  imageAlt: string;
   artworkVariant: 'forgeplate' | 'oromo-lyrics' | 'focus' | 'biftu' | 'mengistu-dealer' | 'personal-finance-analyzer';
 }
 

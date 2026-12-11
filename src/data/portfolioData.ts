@@ -50,6 +50,8 @@ export const PROJECTS: ProjectItem[] = [
     techStack: ['React', 'JavaScript', 'Tailwind', 'HTML', 'CSS', 'Git'],
     status: 'Live',
     liveUrl: 'https://forgeplate-psi.vercel.app',
+    imageSrc: '/projects/forgeplate-3d-studio.jpg',
+    imageAlt: 'ForgePlate 3D hardware design studio showing a precision 3D printer fabricating a glowing geometric bracket alongside CNC machined parts',
     artworkVariant: 'forgeplate',
   },
   {
@@ -63,6 +65,8 @@ export const PROJECTS: ProjectItem[] = [
     techStack: ['Next.js', 'React', 'TypeScript', 'Supabase'],
     status: 'Live',
     liveUrl: 'https://mangistudealer.vercel.app',
+    imageSrc: '/projects/mengistu-dealer-marketplace.jpg',
+    imageAlt: 'Mengistu Dealer real estate and vehicle marketplace showing a modern Ethiopian villa house and SUV in warm Addis Ababa twilight',
     artworkVariant: 'mengistu-dealer',
   },
   {
@@ -76,6 +80,8 @@ export const PROJECTS: ProjectItem[] = [
     techStack: ['Kotlin', 'Jetpack Compose', 'Room'],
     status: 'In Development',
     githubUrl: 'https://github.com/kidanekeneni-code/personal-finance-analyzer',
+    imageSrc: '/projects/personal-finance-analyzer.jpg',
+    imageAlt: 'Personal Finance Analyzer Android finance app showing rising bar graphs, trend charts, and coins on a dark desk',
     artworkVariant: 'personal-finance-analyzer',
   },
   {
@@ -90,6 +96,8 @@ export const PROJECTS: ProjectItem[] = [
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'Tailwind', 'CSS', 'Figma'],
     status: 'In Development',
+    imageSrc: '/projects/oromo-lyrics-music.jpg',
+    imageAlt: 'Oromo Lyrics traditional Ethiopian krar stringed instrument with glowing musical notes and soundwaves',
     artworkVariant: 'oromo-lyrics',
   },
   {
@@ -104,6 +112,8 @@ export const PROJECTS: ProjectItem[] = [
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'HTML', 'CSS', 'Git'],
     status: 'In Development',
+    imageSrc: '/projects/focus-study-productivity.jpg',
+    imageAlt: 'Focus academic productivity app showing a student studying calmly at a tidy desk with a laptop, stacked books, and warm lamp light',
     artworkVariant: 'focus',
   },
   {
@@ -118,6 +128,8 @@ export const PROJECTS: ProjectItem[] = [
     pillTone: 'dark',
     techStack: ['HTML', 'CSS', 'JavaScript', 'Tailwind', 'Figma'],
     status: 'In Development',
+    imageSrc: '/projects/biftu-music-centre.jpg',
+    imageAlt: 'Biftu Music Centre studio stage with a synthesizer keyboard, acoustic guitar, and vocal microphone in warm golden light',
     artworkVariant: 'biftu',
   },
 ];

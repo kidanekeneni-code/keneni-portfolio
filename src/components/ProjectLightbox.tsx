@@ -36,7 +36,10 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
       >
         {/* Top Artwork Preview */}
         <div className="relative h-56 sm:h-64 w-full overflow-hidden">
-          <ProjectArtwork variant={project.artworkVariant} />
+          <ProjectArtwork
+            imageSrc={project.imageSrc}
+            imageAlt={project.imageAlt}
+          />
           <button
             type="button"
             onClick={onClose}
