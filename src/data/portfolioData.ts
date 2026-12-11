@@ -132,6 +132,40 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Biftu Music Centre studio stage with a synthesizer keyboard, acoustic guitar, and vocal microphone in warm golden light',
     artworkVariant: 'biftu',
   },
+  {
+    id: 'vision',
+    title: 'Vision',
+    subtitle: 'AI-powered 3D Exploration Platform',
+    description:
+      'AI-powered 3D exploration platform. Photograph a real device, Gemini identifies it, then explore an interactive 3D model, explode it into parts, and learn about each part with AI help. 29 real devices with real parts.',
+    longDescription:
+      'AI-powered 3D exploration platform. Photograph a real device, Gemini identifies it, then explore an interactive 3D model, explode it into parts, and learn about each part with AI help. 29 real devices with real parts.',
+    pills: ['3D Explorer', 'Gemini AI'],
+    pillTone: 'dark',
+    techStack: ['React', 'TypeScript', 'Gemini AI', '3D'],
+    status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/vision-3d-explorer',
+    imageSrc: '/projects/vision-3d-explorer.jpg',
+    imageAlt: 'Vision 3D exploration platform showing a smartphone exploded into its internal hardware parts floating in dark space with glowing ice blue and summer orange highlights',
+    artworkVariant: 'vision',
+  },
+  {
+    id: 'internship-compass',
+    title: 'Internship Compass',
+    subtitle: 'Find your direction. Discover your next opportunity.',
+    description:
+      'Student platform to find internships and scholarships, with matching that explains why each opportunity fits you, a tracker, CV builder and deadline calendar.',
+    longDescription:
+      'Find your direction. Discover your next opportunity. A student platform to find internships and scholarships, with matching that explains why each opportunity fits you, a tracker, CV builder and deadline calendar.',
+    pills: ['Opportunities', 'Gemini AI'],
+    pillTone: 'dark',
+    techStack: ['React', 'TypeScript', 'Gemini AI'],
+    status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/internship-compass',
+    imageSrc: '/projects/internship-compass.jpg',
+    imageAlt: 'Internship Compass showing an Ethiopian university student holding a glowing compass overlooking a campus with luminous pathways of opportunity at twilight',
+    artworkVariant: 'internship-compass',
+  },
 ];
 
 export const ABOUT_STATS: StatItem[] = [

@@ -14,7 +14,15 @@ export interface ProjectItem {
   plannedUrlNote?: string;
   imageSrc: string;
   imageAlt: string;
-  artworkVariant: 'forgeplate' | 'oromo-lyrics' | 'focus' | 'biftu' | 'mengistu-dealer' | 'personal-finance-analyzer';
+  artworkVariant:
+    | 'forgeplate'
+    | 'oromo-lyrics'
+    | 'focus'
+    | 'biftu'
+    | 'mengistu-dealer'
+    | 'personal-finance-analyzer'
+    | 'vision'
+    | 'internship-compass';
 }
 
 export interface StatItem {
