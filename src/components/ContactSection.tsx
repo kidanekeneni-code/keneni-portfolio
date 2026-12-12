@@ -289,7 +289,7 @@ export const ContactSection: React.FC = () => {
             </a>
           </div>
 
-          <p className="text-[#C0EBFF]/55">&copy; {new Date().getFullYear()} {PROFILE.name} · Placeholder draft</p>
+          <p className="text-[#C0EBFF]/55">&copy; {new Date().getFullYear()} {PROFILE.name}. All rights reserved.</p>
         </div>
       </footer>
     </section>

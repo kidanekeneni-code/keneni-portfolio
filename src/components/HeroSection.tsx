@@ -48,7 +48,7 @@ export const HeroSection: React.FC = () => {
       {/* Bottom Row: Subtle placeholder note on left + Rotating Circular SVG Scroll Badge on bottom-right */}
       <div className="pt-10 flex items-end justify-between gap-6">
         <p className="text-xs text-[#C0EBFF]/60">
-          {PROFILE.school} · {PROFILE.location} (Placeholder draft)
+          {PROFILE.school} · {PROFILE.location}
         </p>
 
         <a

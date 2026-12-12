@@ -19,7 +19,7 @@ export const PROFILE = {
   aboutParagraphs: [
     "I'm Keneni Kidane, a Computer Science student at Haramaya University, based in Addis Ababa, Ethiopia. I am a 3D Creative Developer and UI/UX Designer interested in the intersection of technology, creativity, and digital experiences.",
     'I enjoy turning ideas into functional digital products. My interests include frontend development, interactive 3D experiences, user interface design, application development, and exploring how emerging technologies can solve everyday problems. I believe good digital products should not only look impressive but also be practical, accessible, and enjoyable to use.',
-    'Throughout my learning journey, I have explored different ideas and started building projects across several areas. ForgePlate is my 3D Hardware Design Studio, which is already live. Mengistu Dealer is a real estate and vehicle marketplace designed to connect people with property and vehicle listings. OromoLyrics focuses on making Afaan Oromoo lyrics more accessible through a digital music experience.',
+    'Throughout my learning journey, I have explored different ideas and started building projects across several areas. ForgePlate, my 3D Hardware Design Studio, is finished and live. Mengistu Dealer, a real estate and vehicle marketplace I built for my client Mengistu, is also finished and live, connecting people with property and vehicle listings. OromoLyrics focuses on making Afaan Oromoo lyrics more accessible through a digital music experience.',
     'Other projects I have explored include Focus, an academic productivity application; Biftu Music Centre, a website concept for a music and training centre; and Personal Finance Analyzer, an offline-first application concept for managing income, expenses, and personal budgets.',
     'I work with modern development tools and AI-assisted workflows to experiment, learn, design, and bring ideas to life. Each project gives me an opportunity to improve my technical skills, explore new approaches, and understand how technology can serve different needs.',
     'I am continuously learning, building, and challenging myself to become a better developer and designer. My long-term goal is to create meaningful digital products that combine strong engineering, thoughtful design, and creative thinking.',
@@ -44,7 +44,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Interactive 3D hardware layout and configuration studio crafted with responsive controls and modern web architecture.',
     longDescription:
-      'ForgePlate is an interactive 3D Hardware Design Studio built for exploring custom hardware layouts right in the browser. It combines tactile visual controls, crisp layout geometry, and clean state management.',
+      'ForgePlate is an interactive 3D Hardware Design Studio built for exploring custom hardware layouts right in the browser. It combines tactile visual controls, crisp layout geometry, and clean state management. ForgePlate is finished and live — open it from the Live link to try it.',
     pills: ['3D Studio', 'Web App'],
     pillTone: 'dark',
     techStack: ['React', 'JavaScript', 'Tailwind', 'HTML', 'CSS', 'Git'],
@@ -59,7 +59,7 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Mengistu Dealer',
     subtitle: 'Real Estate & Vehicle Marketplace',
     description: 'Real estate and vehicle marketplace website built for client Mengistu, with listing discovery, user accounts, saved listings, appointment scheduling, and admin dashboard.',
-    longDescription: 'Mengistu Dealer is a real estate and vehicle marketplace website built for client Mengistu. It combines listing discovery with user accounts, saved listings, appointment scheduling, and an admin dashboard for managing listings and appointments.',
+    longDescription: 'Mengistu Dealer is a real estate and vehicle marketplace website built for client Mengistu. It combines listing discovery with user accounts, saved listings, appointment scheduling, and an admin dashboard for managing listings and appointments. The website is finished and live for Mengistu and his clients.',
     pills: ['Marketplace', 'Client Work'],
     pillTone: 'dark',
     techStack: ['Next.js', 'React', 'TypeScript', 'Supabase'],
@@ -91,7 +91,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Clean Afaan Oromoo music and lyrics experience focused on legible reading layouts and intuitive song discovery.',
     longDescription:
-      'Oromo Lyrics is a dedicated lyrics and music companion designed for Afaan Oromoo listeners, pairing clear typographic hierarchy with smooth search and playlist browsing. Placeholder project details ready to expand.',
+      'Oromo Lyrics is a dedicated lyrics and music companion designed for Afaan Oromoo listeners, pairing clear typographic hierarchy with smooth search and playlist browsing.',
     pills: ['Music App', 'UI/UX'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'Tailwind', 'CSS', 'Figma'],
@@ -107,7 +107,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Distraction-free academic workspace helping students organize courses, study timers, and weekly goals.',
     longDescription:
-      'Focus is an academic productivity application structured around calm, low-friction student workflows — combining study timers, course schedules, and progress tracking. Placeholder details to confirm.',
+      'Focus is an academic productivity application structured around calm, low-friction student workflows — combining study timers, course schedules, and progress tracking.',
     pills: ['Productivity', 'Frontend'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'HTML', 'CSS', 'Git'],
@@ -123,7 +123,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Contemporary web presence for Biftu Music Centre showcasing programs, schedules, and welcoming visual identity.',
     longDescription:
-      'A responsive promotional and informational website for Biftu Music Centre designed around clear course navigation, clean dark/editorial visual rhythm, and accessible contact pathways. Placeholder details to confirm.',
+      'A responsive promotional and informational website for Biftu Music Centre designed around clear course navigation, clean dark/editorial visual rhythm, and accessible contact pathways.',
     pills: ['Website', 'Design'],
     pillTone: 'dark',
     techStack: ['HTML', 'CSS', 'JavaScript', 'Tailwind', 'Figma'],
@@ -212,8 +212,8 @@ export const SERVICES: ServiceBentoItem[] = [
     title: 'Web App Development',
     pills: ['Responsive', 'Modern Web'],
     description:
-      'Placeholder description — engineering fast, scalable browser applications with clean architecture and dependable user flows.',
-    placeholderNote: 'Placeholder — to confirm',
+      'I build fast, responsive websites and web applications that work well on phones and computers — from business websites to full platforms with accounts, dashboards and payments-ready flows.',
+    placeholderNote: '',
     artworkVariant: 'webapp',
   },
   {
@@ -221,8 +221,8 @@ export const SERVICES: ServiceBentoItem[] = [
     title: 'Frontend Engineering',
     pills: ['React', 'Tailwind CSS'],
     description:
-      'Placeholder description — crafting maintainable component systems with crisp micro-interactions and pixel-accurate styling.',
-    placeholderNote: 'Placeholder — to confirm',
+      'Clean React and Tailwind CSS interfaces with reusable components, smooth micro-interactions and pixel-accurate styling that matches the design.',
+    placeholderNote: '',
     artworkVariant: 'frontend',
   },
   {
@@ -230,8 +230,8 @@ export const SERVICES: ServiceBentoItem[] = [
     title: 'UI/UX Design',
     pills: ['Figma', 'Design Systems'],
     description:
-      'Placeholder description — designing cohesive interfaces, wireframes, and accessible prototypes centered on visual clarity.',
-    placeholderNote: 'Placeholder — to confirm',
+      'Clear, beautiful interfaces designed in Figma — wireframes, design systems and prototypes that are easy for people to understand and use.',
+    placeholderNote: '',
     artworkVariant: 'uiux',
   },
   {
@@ -239,8 +239,8 @@ export const SERVICES: ServiceBentoItem[] = [
     title: '3D Creative Development',
     pills: ['Interactive 3D', 'Visual Craft'],
     description:
-      'Placeholder description — blending spatial aesthetics, custom vector/3D-style visuals, and expressive web motion.',
-    placeholderNote: 'Placeholder — to confirm',
+      'Interactive 3D experiences and expressive web motion that make products feel alive, like my ForgePlate and Vision projects.',
+    placeholderNote: '',
     artworkVariant: 'creative3d',
   },
 ];
@@ -263,7 +263,7 @@ export const EXPERIENCE_ROWS: ResumeRowItem[] = [
     roleOrDegree: 'Web Developer / Website Builder',
     institution: 'Mengistu Dealer website · for Mengistu',
     description:
-      'Building the Mengistu Dealer website for Mengistu — currently working on it, almost finished.',
+      'Finished and delivered the Mengistu Dealer website for Mengistu — a live real estate and vehicle marketplace with listings, user accounts, appointments and an admin dashboard.',
     placeholderLabel: '',
   },
 ];
@@ -278,6 +278,7 @@ export const TOOLS_GRID: ToolCardItem[] = [
   { id: 'git', name: 'Git', category: 'Version Control' },
   { id: 'cpp', name: 'C++', category: 'Language' },
   { id: 'java', name: 'Java', category: 'Language' },
+  { id: 'javafx', name: 'JavaFX', category: 'Desktop UI' },
 ];
 
 export const TESTIMONIALS: TestimonialItem[] = [

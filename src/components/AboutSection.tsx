@@ -71,7 +71,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
 
               {cvNoticeVisible && (
                 <p role="status" className="mt-3 text-xs text-[#C0EBFF]/75">
-                  Placeholder button — Keneni will attach his verified CV file here later.
+                  My CV is being prepared. Please contact me on WhatsApp and I will send it to you.
                 </p>
               )}
             </div>

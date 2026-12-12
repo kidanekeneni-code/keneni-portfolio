@@ -165,13 +165,15 @@ export const ServicesSection: React.FC = () => {
                   ))}
                 </div>
 
-                <p className="text-sm text-[#C0EBFF]/75 leading-relaxed mb-3">
+                <p className="text-sm text-[#C0EBFF]/75 leading-relaxed">
                   {service.description}
                 </p>
 
-                <p className="text-[11px] text-[#C0EBFF]/55">
-                  {service.placeholderNote}
-                </p>
+                {service.placeholderNote && (
+                  <p className="text-[11px] text-[#C0EBFF]/55 mt-3">
+                    {service.placeholderNote}
+                  </p>
+                )}
               </div>
 
               {/* Vector / UI Mockup Artwork anchored cleanly at bottom edge */}

@@ -74,6 +74,16 @@ const ToolIcon: React.FC<{ id: string }> = ({ id }) => {
           <line x1="9" y1="30.5" x2="25" y2="30.5" className={strokeClass} strokeWidth="2" strokeLinecap="round" />
         </svg>
       );
+    case 'javafx':
+      return (
+        <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">
+          <rect x="5.5" y="7" width="25" height="22" rx="4.5" className={strokeClass} strokeWidth="2" />
+          <line x1="5.5" y1="13" x2="30.5" y2="13" className={strokeClass} strokeWidth="1.8" />
+          <circle cx="9.5" cy="10" r="1.1" className={accentFill} />
+          <circle cx="13" cy="10" r="1.1" className="fill-[#C0EBFF]/70" />
+          <path d="M15.5 16.8L22.5 21L15.5 25.2V16.8Z" className={accentFill} />
+        </svg>
+      );
     default:
       return (
         <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">
@@ -191,7 +201,7 @@ export const ResumeSection: React.FC = () => {
               My favourite tools
             </h3>
             <p className="text-xs text-[#C0EBFF]/60">
-              Skills &amp; tools — placeholder, to confirm
+              Skills &amp; tools I use every day
             </p>
           </div>
 
