@@ -12,7 +12,6 @@ export const NAV_ITEMS: NavItem[] = [
   { id: 'about', label: 'About Me' },
   { id: 'services', label: 'Services' },
   { id: 'resume', label: 'Resume' },
-  { id: 'testimonials', label: 'Testimonials' },
   { id: 'contact', label: 'Contact' },
 ];
 

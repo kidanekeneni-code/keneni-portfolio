@@ -22,7 +22,8 @@ export interface ProjectItem {
     | 'mengistu-dealer'
     | 'personal-finance-analyzer'
     | 'vision'
-    | 'internship-compass';
+    | 'internship-compass'
+    | 'haramaya-lounges';
 }
 
 export interface StatItem {

@@ -1,7 +1,9 @@
 import React, { useEffect } from 'react';
-import { X, ExternalLink, Code2 } from 'lucide-react';
+import { X, ExternalLink, Code2, Clock } from 'lucide-react';
 import { ProjectItem } from '../types/portfolio';
+import { PROFILE } from '../data/portfolioData';
 import { ProjectArtwork } from './PortfolioSection';
+import { WhatsAppIcon } from './SocialIcons';
 
 interface ProjectLightboxProps {
   project: ProjectItem | null;
@@ -22,6 +24,10 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
 
   if (!project) return null;
 
+  const isLive = Boolean(project.liveUrl);
+  const interestedMessage = `Hello Keneni, I am interested in your project ${project.title}`;
+  const whatsappInterestedUrl = `${PROFILE.whatsappUrl}?text=${encodeURIComponent(interestedMessage)}`;
+
   return (
     <div
       role="dialog"
@@ -31,14 +37,15 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
       onClick={onClose}
     >
       <div
-        className="w-full max-w-2xl rounded-[28px] bg-[#071624] border border-[#C0EBFF]/20 overflow-hidden shadow-2xl"
+        className="w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-[28px] bg-[#071624] border border-[#C0EBFF]/20 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top Artwork Preview */}
-        <div className="relative h-56 sm:h-64 w-full overflow-hidden">
+        <div className="relative h-44 sm:h-64 w-full overflow-hidden shrink-0">
           <ProjectArtwork
             imageSrc={project.imageSrc}
             imageAlt={project.imageAlt}
+            eager
           />
           <button
             type="button"
@@ -51,7 +58,7 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
         </div>
 
         {/* Project Details Body */}
-        <div className="p-6 sm:p-8">
+        <div className="p-5 sm:p-8">
           <div className="flex flex-wrap items-center gap-2 mb-3">
             {project.pills.map((pill) => (
               <span
@@ -61,15 +68,16 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
                 {pill}
               </span>
             ))}
-            <span
-              className={`px-3 py-1 rounded-full text-xs font-semibold ${
-                project.status === 'Live'
-                  ? 'bg-[#F59E71] text-[#050505]'
-                  : 'border border-[#C0EBFF]/20 text-[#C0EBFF]/80'
-              }`}
-            >
-              {project.status}
-            </span>
+            {isLive ? (
+              <span className="px-3 py-1 rounded-full text-xs font-semibold bg-[#F59E71] text-[#050505]">
+                {project.status}
+              </span>
+            ) : (
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border border-[#F59E71]/45 bg-[#F59E71]/12 text-[#F59E71]">
+                <Clock className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Coming Soon · Not live yet</span>
+              </span>
+            )}
           </div>
 
           <h3
@@ -82,9 +90,20 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
             {project.subtitle}
           </p>
 
-          <p className="text-sm sm:text-base text-[#F4F4F5]/90 leading-relaxed mb-6">
+          <p className="text-sm sm:text-base text-[#F4F4F5]/90 leading-relaxed mb-5">
             {project.longDescription}
           </p>
+
+          {!isLive && (
+            <div className="mb-5 rounded-2xl border border-[#F59E71]/30 bg-[#002B4C]/45 px-4 py-3.5">
+              <p className="text-sm text-[#C0EBFF]/90 leading-relaxed">
+                Thank you for your interest in{' '}
+                <span className="font-semibold text-[#F4F4F5]">{project.title}</span>. This
+                project is not live yet — I am working on it now, and it will be live soon. Please
+                check back, or contact me if you would like to know more.
+              </p>
+            </div>
+          )}
 
           <div className="mb-6">
             <p className="text-xs text-[#C0EBFF]/60 mb-2">Tech Stack</p>
@@ -93,7 +112,7 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
             </p>
           </div>
 
-          <div className="pt-5 border-t border-[#242426] flex flex-wrap items-center justify-between gap-4">
+          <div className="pt-5 border-t border-[#242426] flex flex-wrap items-center justify-between gap-3">
             {project.liveUrl ? (
               <a
                 href={project.liveUrl}
@@ -104,18 +123,30 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
                 <span>Open Live Project</span>
                 <ExternalLink className="w-4 h-4" />
               </a>
-            ) : project.plannedUrlNote ? (
-              <p className="text-xs sm:text-sm text-[#C0EBFF]/75 max-w-md break-words">
-                {project.plannedUrlNote}
-              </p>
             ) : (
-              <span className="text-sm text-[#C0EBFF]/75">
-                Status: {project.status} {project.githubUrl && (
-            <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white/10 px-5 py-3 text-sm font-semibold text-white ring-1 ring-white/20 transition hover:bg-white/20">
-              View on GitHub <Code2 className="h-4 w-4" />
-            </a>
-          )}
-              </span>
+              <div className="flex flex-wrap items-center gap-3">
+                <a
+                  href={whatsappInterestedUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-accent-gradient inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold whitespace-nowrap"
+                >
+                  <WhatsAppIcon className="w-4 h-4" />
+                  <span>I&apos;m interested</span>
+                </a>
+
+                {project.githubUrl && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-[#C0EBFF]/25 bg-[#002B4C]/55 px-5 py-3 text-sm font-semibold text-[#C0EBFF] hover:border-[#F59E71] hover:text-[#F59E71] transition-colors whitespace-nowrap"
+                  >
+                    <span>View on GitHub</span>
+                    <Code2 className="h-4 w-4" />
+                  </a>
+                )}
+              </div>
             )}
 
             <button

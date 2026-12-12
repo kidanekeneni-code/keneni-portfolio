@@ -166,6 +166,23 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Internship Compass showing an Ethiopian university student holding a glowing compass overlooking a campus with luminous pathways of opportunity at twilight',
     artworkVariant: 'internship-compass',
   },
+  {
+    id: 'haramaya-lounges',
+    title: 'Haramaya Lounges',
+    subtitle: 'Haramaya University Lounge Guide & Map',
+    description:
+      'Students choose a lounge inside Haramaya University, see menu details, prices and availability (open/closed, seats free or full, sold-out items), and follow a map inside the app to find where the lounge is. Sample lounges for now, real data coming.',
+    longDescription:
+      'Students choose a lounge inside Haramaya University, see menu details, prices and availability (open/closed, seats free or full, sold-out items), and follow a map inside the app to find where the lounge is. Sample lounges for now, real data coming.',
+    pills: ['Lounge Guide', 'Interactive Map'],
+    pillTone: 'dark',
+    techStack: ['HTML', 'CSS', 'JavaScript', 'Leaflet', 'OpenStreetMap'],
+    status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/campus-lounges',
+    imageSrc: '/projects/haramaya-lounges.jpg',
+    imageAlt: 'Haramaya Lounges showing Ethiopian university students sharing food and coffee in a warm lounge cafe with a glowing interactive map path and pins',
+    artworkVariant: 'haramaya-lounges',
+  },
 ];
 
 export const ABOUT_STATS: StatItem[] = [

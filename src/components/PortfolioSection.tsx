@@ -8,14 +8,15 @@ import { Reveal } from './Reveal';
 export const ProjectArtwork: React.FC<{
   imageSrc: string;
   imageAlt: string;
-}> = ({ imageSrc, imageAlt }) => {
+  eager?: boolean;
+}> = ({ imageSrc, imageAlt, eager = false }) => {
   return (
     <div className="relative h-full w-full overflow-hidden bg-[#050505]">
       <img
         src={imageSrc}
         alt={imageAlt}
         referrerPolicy="no-referrer"
-        loading="lazy"
+        loading={eager ? 'eager' : 'lazy'}
         decoding="async"
         className="w-full h-full object-cover object-center block"
       />

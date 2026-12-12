@@ -6,7 +6,6 @@ import { PortfolioSection } from './components/PortfolioSection';
 import { AboutSection } from './components/AboutSection';
 import { ServicesSection } from './components/ServicesSection';
 import { ResumeSection } from './components/ResumeSection';
-import { TestimonialsSection } from './components/TestimonialsSection';
 import { ContactSection } from './components/ContactSection';
 import { ProjectLightbox } from './components/ProjectLightbox';
 import { ProjectItem } from './types/portfolio';
@@ -17,7 +16,6 @@ const OBSERVED_SECTION_IDS = [
   'about',
   'services',
   'resume',
-  'testimonials',
   'contact',
 ];
 
@@ -147,10 +145,7 @@ export default function App() {
             {/* 5. Resume & Tools Section */}
             <ResumeSection />
 
-            {/* 6. Testimonials Carousel */}
-            <TestimonialsSection onOpenProject={setSelectedProject} />
-
-            {/* 7. Minimalist Contact Form & Footer */}
+            {/* 6. Minimalist Contact Form & Footer */}
             <ContactSection />
           </main>
         </div>
