@@ -113,18 +113,18 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
           </div>
 
           <div className="pt-5 border-t border-[#242426] flex flex-wrap items-center justify-between gap-3">
-            {project.liveUrl ? (
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-accent-gradient inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold whitespace-nowrap"
-              >
-                <span>Open Live Project</span>
-                <ExternalLink className="w-4 h-4" />
-              </a>
-            ) : (
-              <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
+              {project.liveUrl ? (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-accent-gradient inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold whitespace-nowrap"
+                >
+                  <span>Open Live Project</span>
+                  <ExternalLink className="w-4 h-4" />
+                </a>
+              ) : (
                 <a
                   href={whatsappInterestedUrl}
                   target="_blank"
@@ -134,20 +134,20 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
                   <WhatsAppIcon className="w-4 h-4" />
                   <span>I&apos;m interested</span>
                 </a>
+              )}
 
-                {project.githubUrl && (
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full border border-[#C0EBFF]/25 bg-[#002B4C]/55 px-5 py-3 text-sm font-semibold text-[#C0EBFF] hover:border-[#F59E71] hover:text-[#F59E71] transition-colors whitespace-nowrap"
-                  >
-                    <span>View on GitHub</span>
-                    <Code2 className="h-4 w-4" />
-                  </a>
-                )}
-              </div>
-            )}
+              {project.githubUrl && (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#C0EBFF]/25 bg-[#002B4C]/55 px-5 py-3 text-sm font-semibold text-[#C0EBFF] hover:border-[#F59E71] hover:text-[#F59E71] transition-colors whitespace-nowrap"
+                >
+                  <span>View on GitHub</span>
+                  <Code2 className="h-4 w-4" />
+                </a>
+              )}
+            </div>
 
             <button
               type="button"

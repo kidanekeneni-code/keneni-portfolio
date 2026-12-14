@@ -156,11 +156,12 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Student platform to find internships and scholarships, with matching that explains why each opportunity fits you, a tracker, CV builder and deadline calendar.',
     longDescription:
-      'Find your direction. Discover your next opportunity. A student platform to find internships and scholarships, with matching that explains why each opportunity fits you, a tracker, CV builder and deadline calendar.',
+      'Find your direction. Discover your next opportunity. A student platform to find internships and scholarships, with matching that explains why each opportunity fits you, a tracker, CV builder and deadline calendar. Internship Compass is finished and live — open it from the Live link to try it.',
     pills: ['Opportunities', 'Gemini AI'],
     pillTone: 'dark',
     techStack: ['React', 'TypeScript', 'Gemini AI'],
-    status: 'In Development',
+    status: 'Live',
+    liveUrl: 'https://internship-compass-ochre.vercel.app',
     githubUrl: 'https://github.com/kidanekeneni-code/internship-compass',
     imageSrc: '/projects/internship-compass.jpg',
     imageAlt: 'Internship Compass showing an Ethiopian university student holding a glowing compass overlooking a campus with luminous pathways of opportunity at twilight',
