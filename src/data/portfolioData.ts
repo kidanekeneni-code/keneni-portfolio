@@ -19,8 +19,8 @@ export const PROFILE = {
   aboutParagraphs: [
     "I'm Keneni Kidane, a Computer Science student at Haramaya University, based in Addis Ababa, Ethiopia. I am a 3D Creative Developer and UI/UX Designer interested in the intersection of technology, creativity, and digital experiences.",
     'I enjoy turning ideas into functional digital products. My interests include frontend development, interactive 3D experiences, user interface design, application development, and exploring how emerging technologies can solve everyday problems. I believe good digital products should not only look impressive but also be practical, accessible, and enjoyable to use.',
-    'Throughout my learning journey, I have explored different ideas and started building projects across several areas. ForgePlate, my 3D Hardware Design Studio, is finished and live. Mengistu Dealer, a real estate and vehicle marketplace I built for my client Mengistu, is also finished and live, connecting people with property and vehicle listings. OromoLyrics focuses on making Afaan Oromoo lyrics more accessible through a digital music experience.',
-    'Other projects I have explored include Focus, an academic productivity application; Biftu Music Centre, a website concept for a music and training centre; and Personal Finance Analyzer, an offline-first application concept for managing income, expenses, and personal budgets.',
+    'Throughout my learning journey, I have explored different ideas and started building projects across several areas. ForgePlate, my 3D Hardware Design Studio, is finished and live. Dealer Marketplace, a real estate and vehicle marketplace I built for a client, is also finished and live, connecting people with property and vehicle listings. oroLyrics focuses on making Afaan Oromoo lyrics more accessible through a digital music experience.',
+    'Other projects I have explored include Focus, an academic productivity application; Biiftu Music Center, a website for a music and training centre; and PocketNest, an Android money application for managing accounts, spending, and savings.',
     'I work with modern development tools and AI-assisted workflows to experiment, learn, design, and bring ideas to life. Each project gives me an opportunity to improve my technical skills, explore new approaches, and understand how technology can serve different needs.',
     'I am continuously learning, building, and challenging myself to become a better developer and designer. My long-term goal is to create meaningful digital products that combine strong engineering, thoughtful design, and creative thinking.',
   ],
@@ -55,49 +55,59 @@ export const PROJECTS: ProjectItem[] = [
     artworkVariant: 'forgeplate',
   },
   {
-    id: 'mengistu-dealer',
-    title: 'Mengistu Dealer',
-    subtitle: 'Real Estate & Vehicle Marketplace',
-    description: 'Real estate and vehicle marketplace website built for client Mengistu, with listing discovery, user accounts, saved listings, appointment scheduling, and admin dashboard.',
-    longDescription: 'Mengistu Dealer is a real estate and vehicle marketplace website built for client Mengistu. It combines listing discovery with user accounts, saved listings, appointment scheduling, and an admin dashboard for managing listings and appointments. The website is finished and live for Mengistu and his clients.',
+    id: 'dealer-marketplace',
+    title: 'Dealer Marketplace',
+    subtitle: 'Real Estate & Vehicle Marketplace — Client Project',
+    description:
+      'Real estate and vehicle marketplace website built for a client, with listing discovery, user accounts, saved listings, appointment scheduling, and admin dashboard.',
+    longDescription:
+      'Dealer Marketplace is a real estate and vehicle marketplace website I built for a client. It combines listing discovery with user accounts, saved listings, appointment scheduling, and an admin dashboard for managing listings and appointments. The website is finished and live for the client and his customers.',
     pills: ['Marketplace', 'Client Work'],
     pillTone: 'dark',
     techStack: ['Next.js', 'React', 'TypeScript', 'Supabase'],
     status: 'Live',
     liveUrl: 'https://mangistudealer.vercel.app',
-    imageSrc: '/projects/mengistu-dealer-marketplace.jpg',
-    imageAlt: 'Mengistu Dealer real estate and vehicle marketplace showing a modern Ethiopian villa house and SUV in warm Addis Ababa twilight',
-    artworkVariant: 'mengistu-dealer',
+    imageSrc: '/projects/dealer-marketplace.jpg',
+    imageAlt:
+      'Dealer Marketplace real estate and vehicle marketplace showing a modern Ethiopian villa house and SUV in warm Addis Ababa twilight',
+    artworkVariant: 'dealer-marketplace',
   },
   {
     id: 'personal-finance-analyzer',
-    title: 'Personal Finance Analyzer',
-    subtitle: 'Offline-first Android finance app',
-    description: 'Offline-first Android app to understand and control money, in ETB, with income/expense entry, budgets, charts and savings goals.',
-    longDescription: 'Personal Finance Analyzer is an offline-first Android app to understand and control money, in ETB. It offers income and expense entry, budgets, charts and savings goals, so everyday spending stays visible and under control.',
+    title: 'PocketNest',
+    subtitle: 'Your money nest in your pocket — Android finance app',
+    description:
+      'Android money app for Ethiopia. It reads Telebirr and bank messages on your phone, shows true balances per account, reasons for spending, statistics and a saving plan — in English, Amharic and Afaan Oromoo.',
+    longDescription:
+      'PocketNest is an Android money app for Ethiopia. It reads Telebirr and bank messages on your phone, shows true balances per account, reasons for spending, statistics and a saving plan — in English, Amharic and Afaan Oromoo. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
     pills: ['Android App', 'Finance'],
     pillTone: 'light',
     techStack: ['Kotlin', 'Jetpack Compose', 'Room'],
     status: 'In Development',
     githubUrl: 'https://github.com/kidanekeneni-code/personal-finance-analyzer',
+    downloadUrl:
+      'https://github.com/kidanekeneni-code/personal-finance-analyzer/releases/download/v1.1.6/personal-finance-analyzer-v1.1.6.apk',
     imageSrc: '/projects/personal-finance-analyzer.jpg',
-    imageAlt: 'Personal Finance Analyzer Android finance app showing rising bar graphs, trend charts, and coins on a dark desk',
+    imageAlt:
+      'PocketNest Android finance app showing rising bar graphs, trend charts, and coins on a dark desk',
     artworkVariant: 'personal-finance-analyzer',
   },
   {
     id: 'oromo-lyrics',
-    title: 'Oromo Lyrics',
-    subtitle: 'Afaan Oromoo Lyrics & Music app',
+    title: 'oroLyrics',
+    subtitle: 'Afaan Oromoo Music & Lyrics — Android app',
     description:
-      'Clean Afaan Oromoo music and lyrics experience focused on legible reading layouts and intuitive song discovery.',
+      'Clean Afaan Oromoo music player. Import music from your phone, play in the background, follow synced lyrics, detect the song key and transpose it to your voice.',
     longDescription:
-      'Oromo Lyrics is a dedicated lyrics and music companion designed for Afaan Oromoo listeners, pairing clear typographic hierarchy with smooth search and playlist browsing.',
+      'oroLyrics is a clean Afaan Oromoo music player for Android. Import music from your phone, play in the background, follow synced lyrics, detect the song key and transpose it to your voice.',
     pills: ['Music App', 'UI/UX'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'Tailwind', 'CSS', 'Figma'],
     status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/oromo-lyrics',
     imageSrc: '/projects/oromo-lyrics-music.jpg',
-    imageAlt: 'Oromo Lyrics traditional Ethiopian krar stringed instrument with glowing musical notes and soundwaves',
+    imageAlt:
+      'oroLyrics traditional Ethiopian krar stringed instrument with glowing musical notes and soundwaves',
     artworkVariant: 'oromo-lyrics',
   },
   {
@@ -105,31 +115,35 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Focus',
     subtitle: 'Academic Productivity app',
     description:
-      'Distraction-free academic workspace helping students organize courses, study timers, and weekly goals.',
+      'Academic productivity app for students — study timer with screen-saver mode, tasks, notes and flashcards, courses, exams and progress, in a calm dark design.',
     longDescription:
-      'Focus is an academic productivity application structured around calm, low-friction student workflows — combining study timers, course schedules, and progress tracking.',
+      'Focus is an academic productivity app for students — study timer with screen-saver mode, tasks, notes and flashcards, courses, exams and progress, in a calm dark design.',
     pills: ['Productivity', 'Frontend'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'HTML', 'CSS', 'Git'],
     status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/focus-academic-productivity',
     imageSrc: '/projects/focus-study-productivity.jpg',
-    imageAlt: 'Focus academic productivity app showing a student studying calmly at a tidy desk with a laptop, stacked books, and warm lamp light',
+    imageAlt:
+      'Focus academic productivity app showing a student studying calmly at a tidy desk with a laptop, stacked books, and warm lamp light',
     artworkVariant: 'focus',
   },
   {
     id: 'biftu-music-centre',
-    title: 'Biftu Music Centre',
-    subtitle: 'Biftu Music Centre website',
+    title: 'Biiftu Music Center',
+    subtitle: 'Biiftu Music Center website',
     description:
-      'Contemporary web presence for Biftu Music Centre showcasing programs, schedules, and welcoming visual identity.',
+      'Website for a music and training centre in Dembi Dollo — courses and prices, registration, announcements, three languages and colour themes.',
     longDescription:
-      'A responsive promotional and informational website for Biftu Music Centre designed around clear course navigation, clean dark/editorial visual rhythm, and accessible contact pathways.',
+      'Biiftu Music Center is a website for a music and training centre in Dembi Dollo featuring courses and prices, student registration, announcements, three languages (Afaan Oromoo, Amharic, English), and colour themes.',
     pills: ['Website', 'Design'],
     pillTone: 'dark',
     techStack: ['HTML', 'CSS', 'JavaScript', 'Tailwind', 'Figma'],
     status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/biiftu-music-center',
     imageSrc: '/projects/biftu-music-centre.jpg',
-    imageAlt: 'Biftu Music Centre studio stage with a synthesizer keyboard, acoustic guitar, and vocal microphone in warm golden light',
+    imageAlt:
+      'Biiftu Music Center studio stage with a synthesizer keyboard, acoustic guitar, and vocal microphone in warm golden light',
     artworkVariant: 'biftu',
   },
   {
@@ -179,7 +193,7 @@ export const PROJECTS: ProjectItem[] = [
     pillTone: 'dark',
     techStack: ['HTML', 'CSS', 'JavaScript', 'Leaflet', 'OpenStreetMap'],
     status: 'In Development',
-    githubUrl: 'https://github.com/kidanekeneni-code/campus-lounges',
+    githubUrl: 'https://github.com/kidanekeneni-code/haramaya-lounges',
     imageSrc: '/projects/haramaya-lounges.jpg',
     imageAlt: 'Haramaya Lounges showing Ethiopian university students sharing food and coffee in a warm lounge cafe with a glowing interactive map path and pins',
     artworkVariant: 'haramaya-lounges',
@@ -259,12 +273,21 @@ export const EDUCATION_ROWS: ResumeRowItem[] = [
 
 export const EXPERIENCE_ROWS: ResumeRowItem[] = [
   {
-    id: 'exp-mengistu',
+    id: 'exp-dealer-marketplace',
     period: '2026',
     roleOrDegree: 'Web Developer / Website Builder',
-    institution: 'Mengistu Dealer website · for Mengistu',
+    institution: 'Dealer marketplace website · Client project',
     description:
-      'Finished and delivered the Mengistu Dealer website for Mengistu — a live real estate and vehicle marketplace with listings, user accounts, appointments and an admin dashboard.',
+      'Finished and delivered a dealer marketplace website for a client — a live real estate and vehicle marketplace with listings, user accounts, appointments and an admin dashboard.',
+    placeholderLabel: '',
+  },
+  {
+    id: 'exp-biiftu',
+    period: '2026',
+    roleOrDegree: 'Web Developer / Website Builder',
+    institution: 'Biiftu Music Center website · Dembi Dollo',
+    description:
+      'Building the Biiftu Music Center website — courses and prices, student registration, announcements, three languages (Afaan Oromoo, Amharic, English) and colour themes for a music and training centre in Dembi Dollo.',
     placeholderLabel: '',
   },
 ];
@@ -302,12 +325,12 @@ export const TESTIMONIALS: TestimonialItem[] = [
       'Keneni manages work well, codes cleanly, and finishes on time. He is reliable and easy to work with.',
   },
   {
-    id: 'test-mangistu',
-    initials: 'M',
-    clientName: 'Mangistu',
-    clientRole: 'Client, broker, Keneni built his website (Mengistu Dealer)',
+    id: 'test-client',
+    initials: 'C',
+    clientName: 'Client',
+    clientRole: 'Client, broker — I built his marketplace website',
     rating: 5,
     quote:
-      'Keneni built my website for Mengistu Dealer. He managed the work well, coded it well, and finished on time.',
+      'Keneni built my marketplace website. He managed the work well, coded it well, and finished on time.',
   },
 ];

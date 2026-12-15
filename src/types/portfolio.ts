@@ -10,6 +10,7 @@ export interface ProjectItem {
   status: 'Live' | 'In Development';
   liveUrl?: string;
   githubUrl?: string;
+  downloadUrl?: string;
   plannedLiveUrl?: string;
   plannedUrlNote?: string;
   imageSrc: string;
@@ -19,7 +20,7 @@ export interface ProjectItem {
     | 'oromo-lyrics'
     | 'focus'
     | 'biftu'
-    | 'mengistu-dealer'
+    | 'dealer-marketplace'
     | 'personal-finance-analyzer'
     | 'vision'
     | 'internship-compass'

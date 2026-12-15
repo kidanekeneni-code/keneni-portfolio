@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { X, ExternalLink, Code2, Clock } from 'lucide-react';
+import { X, ExternalLink, Code2, Clock, Download } from 'lucide-react';
 import { ProjectItem } from '../types/portfolio';
 import { PROFILE } from '../data/portfolioData';
 import { ProjectArtwork } from './PortfolioSection';
@@ -25,6 +25,7 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
   if (!project) return null;
 
   const isLive = Boolean(project.liveUrl);
+  const hasDownload = Boolean(project.downloadUrl);
   const interestedMessage = `Hello Keneni, I am interested in your project ${project.title}`;
   const whatsappInterestedUrl = `${PROFILE.whatsappUrl}?text=${encodeURIComponent(interestedMessage)}`;
 
@@ -97,10 +98,21 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
           {!isLive && (
             <div className="mb-5 rounded-2xl border border-[#F59E71]/30 bg-[#002B4C]/45 px-4 py-3.5">
               <p className="text-sm text-[#C0EBFF]/90 leading-relaxed">
-                Thank you for your interest in{' '}
-                <span className="font-semibold text-[#F4F4F5]">{project.title}</span>. This
-                project is not live yet — I am working on it now, and it will be live soon. Please
-                check back, or contact me if you would like to know more.
+                {hasDownload ? (
+                  <>
+                    Thank you for your interest in{' '}
+                    <span className="font-semibold text-[#F4F4F5]">{project.title}</span>. You can
+                    download and try the Android app now — it is still being improved, and the full
+                    release will be live soon. Please contact me if you would like to know more.
+                  </>
+                ) : (
+                  <>
+                    Thank you for your interest in{' '}
+                    <span className="font-semibold text-[#F4F4F5]">{project.title}</span>. This
+                    project is not live yet — I am working on it now, and it will be live soon.
+                    Please check back, or contact me if you would like to know more.
+                  </>
+                )}
               </p>
             </div>
           )}
@@ -112,50 +124,76 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
             </p>
           </div>
 
-          <div className="pt-5 border-t border-[#242426] flex flex-wrap items-center justify-between gap-3">
-            <div className="flex flex-wrap items-center gap-3">
-              {project.liveUrl ? (
-                <a
-                  href={project.liveUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-accent-gradient inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold whitespace-nowrap"
-                >
-                  <span>Open Live Project</span>
-                  <ExternalLink className="w-4 h-4" />
-                </a>
-              ) : (
-                <a
-                  href={whatsappInterestedUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-accent-gradient inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold whitespace-nowrap"
-                >
-                  <WhatsAppIcon className="w-4 h-4" />
-                  <span>I&apos;m interested</span>
-                </a>
-              )}
+          <div className="pt-5 border-t border-[#242426]">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center gap-3">
+                {project.liveUrl ? (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-accent-gradient inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold whitespace-nowrap"
+                  >
+                    <span>Open Live Project</span>
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                ) : (
+                  <>
+                    {project.downloadUrl && (
+                      <a
+                        href={project.downloadUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn-accent-gradient inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold whitespace-nowrap"
+                      >
+                        <Download className="w-4 h-4" />
+                        <span>Download APK</span>
+                      </a>
+                    )}
 
-              {project.githubUrl && (
-                <a
-                  href={project.githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-[#C0EBFF]/25 bg-[#002B4C]/55 px-5 py-3 text-sm font-semibold text-[#C0EBFF] hover:border-[#F59E71] hover:text-[#F59E71] transition-colors whitespace-nowrap"
-                >
-                  <span>View on GitHub</span>
-                  <Code2 className="h-4 w-4" />
-                </a>
-              )}
+                    <a
+                      href={whatsappInterestedUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={
+                        hasDownload
+                          ? 'inline-flex items-center gap-2 rounded-full border border-[#F59E71]/45 bg-[#F59E71]/12 px-5 py-3 text-sm font-semibold text-[#F59E71] hover:bg-[#F59E71]/20 transition-colors whitespace-nowrap'
+                          : 'btn-accent-gradient inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold whitespace-nowrap'
+                      }
+                    >
+                      <WhatsAppIcon className="w-4 h-4" />
+                      <span>I&apos;m interested</span>
+                    </a>
+                  </>
+                )}
+
+                {project.githubUrl && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-[#C0EBFF]/25 bg-[#002B4C]/55 px-5 py-3 text-sm font-semibold text-[#C0EBFF] hover:border-[#F59E71] hover:text-[#F59E71] transition-colors whitespace-nowrap"
+                  >
+                    <span>View on GitHub</span>
+                    <Code2 className="h-4 w-4" />
+                  </a>
+                )}
+              </div>
+
+              <button
+                type="button"
+                onClick={onClose}
+                className="px-5 py-2.5 rounded-full border border-[#C0EBFF]/20 hover:border-[#F59E71] text-sm font-medium text-[#C0EBFF] hover:text-[#F4F4F5] transition-colors cursor-pointer"
+              >
+                Close
+              </button>
             </div>
 
-            <button
-              type="button"
-              onClick={onClose}
-              className="px-5 py-2.5 rounded-full border border-[#C0EBFF]/20 hover:border-[#F59E71] text-sm font-medium text-[#C0EBFF] hover:text-[#F4F4F5] transition-colors cursor-pointer"
-            >
-              Close
-            </button>
+            {project.downloadUrl && (
+              <p className="mt-3 text-xs text-[#C0EBFF]/70">
+                Android app — your phone may ask you to allow installing from your browser.
+              </p>
+            )}
           </div>
         </div>
       </div>
