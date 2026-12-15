@@ -60,18 +60,17 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
             ))}
 
             <div className="pt-2">
-              <button
-                type="button"
+              <a
+                href="/Keneni-Kidane-CV.pdf" download
                 onClick={onDownloadCv}
                 className="btn-accent-gradient inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full text-sm font-semibold whitespace-nowrap cursor-pointer"
               >
                 <span>Download CV</span>
                 <Download className="w-4 h-4" />
-              </button>
-
+              </a>
               {cvNoticeVisible && (
                 <p role="status" className="mt-3 text-xs text-[#C0EBFF]/75">
-                  My CV is being prepared. Please contact me on WhatsApp and I will send it to you.
+                              1-page PDF
                 </p>
               )}
             </div>
