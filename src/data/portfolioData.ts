@@ -23,6 +23,7 @@ export const PROFILE = {
     'Other projects I have explored include Focus, an academic productivity application; Biiftu Music Center, a website for a music and training centre; and PocketNest, an Android money application for managing accounts, spending, and savings.',
     'I work with modern development tools and AI-assisted workflows to experiment, learn, design, and bring ideas to life. Each project gives me an opportunity to improve my technical skills, explore new approaches, and understand how technology can serve different needs.',
     'I am continuously learning, building, and challenging myself to become a better developer and designer. My long-term goal is to create meaningful digital products that combine strong engineering, thoughtful design, and creative thinking.',
+    'Outside coding, I play keyboard and have mixed live sound in church for about 7 years — music and technology together is my special strength.',
   ],
   email: 'Kidanekeneni@gmail.com',
   phone: '+251935054848',
@@ -99,12 +100,13 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Clean Afaan Oromoo music player. Import music from your phone, play in the background, follow synced lyrics, detect the song key and transpose it to your voice.',
     longDescription:
-      'oroLyrics is a clean Afaan Oromoo music player for Android. Import music from your phone, play in the background, follow synced lyrics, detect the song key and transpose it to your voice.',
+      'oroLyrics is a clean Afaan Oromoo music player for Android. Import music from your phone, play in the background, follow synced lyrics, detect the song key and transpose it to your voice. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
     pills: ['Music App', 'UI/UX'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'Tailwind', 'CSS', 'Figma'],
     status: 'In Development',
     githubUrl: 'https://github.com/kidanekeneni-code/oromo-lyrics',
+        downloadUrl: '/downloads/oroLyrics124.apk',
     imageSrc: '/projects/oromo-lyrics-music.jpg',
     imageAlt:
       'oroLyrics traditional Ethiopian krar stringed instrument with glowing musical notes and soundwaves',
@@ -117,12 +119,13 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Academic productivity app for students — study timer with screen-saver mode, tasks, notes and flashcards, courses, exams and progress, in a calm dark design.',
     longDescription:
-      'Focus is an academic productivity app for students — study timer with screen-saver mode, tasks, notes and flashcards, courses, exams and progress, in a calm dark design.',
+      'Focus is an academic productivity app for students — study timer with screen-saver mode, tasks, notes and flashcards, courses, exams and progress, in a calm dark design. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
     pills: ['Productivity', 'Frontend'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'HTML', 'CSS', 'Git'],
     status: 'In Development',
     githubUrl: 'https://github.com/kidanekeneni-code/focus-academic-productivity',
+        downloadUrl: '/downloads/Focus.apk',
     imageSrc: '/projects/focus-study-productivity.jpg',
     imageAlt:
       'Focus academic productivity app showing a student studying calmly at a tidy desk with a laptop, stacked books, and warm lamp light',
@@ -290,6 +293,7 @@ export const EXPERIENCE_ROWS: ResumeRowItem[] = [
       'Building the Biiftu Music Center website — courses and prices, student registration, announcements, three languages (Afaan Oromoo, Amharic, English) and colour themes for a music and training centre in Dembi Dollo.',
     placeholderLabel: '',
   },
+  { id: 'exp-sound-mixer', period: 'About 7 years', roleOrDegree: 'Volunteer Sound Mixer', institution: 'Church live sound', description: 'Mixed live sound for church services and events for about 7 years, balancing microphones and instruments for clear sound. This is the music background behind my keyboard playing and my music apps.', placeholderLabel: '' },
 ];
 
 export const TOOLS_GRID: ToolCardItem[] = [
@@ -334,3 +338,5 @@ export const TESTIMONIALS: TestimonialItem[] = [
       'Keneni built my marketplace website. He managed the work well, coded it well, and finished on time.',
   },
 ];
+
+
