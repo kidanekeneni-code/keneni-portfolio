@@ -24,7 +24,8 @@ export interface ProjectItem {
     | 'personal-finance-analyzer'
     | 'vision'
     | 'internship-compass'
-    | 'haramaya-lounges';
+    | 'haramaya-lounges'
+    | 'sentinel';
 }
 
 export interface StatItem {
