@@ -74,6 +74,24 @@ export const PROJECTS: ProjectItem[] = [
     artworkVariant: 'dealer-marketplace',
   },
   {
+    id: 'sentinel',
+    title: 'Sentinel',
+    subtitle: 'PC & Android Diagnostics and Cybersecurity app',
+    description:
+      'PC and Android device diagnostics and personal cybersecurity app. It monitors USB, Bluetooth and Wi-Fi, shows USB name, condition and health, measures real file-transfer speed with charts, scans files and APKs, and for every failure it tells what is wrong and how to fix it step by step. Offline-first, no account, no cloud.',
+    longDescription:
+      'Sentinel is a PC and Android device diagnostics and personal cybersecurity app. It monitors USB, Bluetooth and Wi-Fi, shows USB name, condition and health, measures real file-transfer speed with charts, scans files and APKs, and for every failure it tells what is wrong and how to fix it step by step. Offline-first, no account, no cloud.',
+    pills: ['Cybersecurity', 'Offline-first'],
+    pillTone: 'dark',
+    techStack: ['Python', 'Kotlin', 'HTML', 'CSS', 'JavaScript'],
+    status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/sentinel-security-suite',
+    imageSrc: '/projects/sentinel-desktop.png',
+    imageAlt:
+      'Sentinel desktop app showing PC and Android device diagnostics and cybersecurity monitoring',
+    artworkVariant: 'sentinel',
+  },
+  {
     id: 'personal-finance-analyzer',
     title: 'PocketNest',
     subtitle: 'Your money nest in your pocket — Android finance app',
