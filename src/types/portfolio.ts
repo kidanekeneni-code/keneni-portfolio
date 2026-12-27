@@ -50,7 +50,7 @@ export interface ResumeRowItem {
   roleOrDegree: string;
   institution: string;
   description: string;
-  placeholderLabel: string;
+  placeholderLabel: string; links?: { label: string; href: string }[];
 }
 
 export interface ToolCardItem {
