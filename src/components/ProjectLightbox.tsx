@@ -24,7 +24,7 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
 
   if (!project) return null;
 
-  const isLive = Boolean(project.liveUrl);
+  const isLive = Boolean(project.liveUrl) || (project.status === 'Live' && Boolean(project.downloadUrl)); const apkVersion = (() => { const m = project.downloadUrl?.match(/v(\d+\.\d+\.\d+)/); if (m) return `v${m[1]}`; const d = project.downloadUrl?.match(/(\d)(\d)(\d)\.apk$/); return d ? `v${d[1]}.${d[2]}.${d[3]}` : null; })();
   const hasDownload = Boolean(project.downloadUrl);
   const interestedMessage = `Hello Keneni, I am interested in your project ${project.title}`;
   const whatsappInterestedUrl = `${PROFILE.whatsappUrl}?text=${encodeURIComponent(interestedMessage)}`;
@@ -76,7 +76,7 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
             ) : (
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border border-[#F59E71]/45 bg-[#F59E71]/12 text-[#F59E71]">
                 <Clock className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Coming Soon · Not live yet</span>
+                <span>{hasDownload ? 'APK Available' + (apkVersion ? ' ' + apkVersion : '') + ' · In Development' : 'In Development · Not live yet'}</span>
               </span>
             )}
           </div>
@@ -95,21 +95,19 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
             {project.longDescription}
           </p>
 
-          {!isLive && (
+          {(!isLive || hasDownload) && (
             <div className="mb-5 rounded-2xl border border-[#F59E71]/30 bg-[#002B4C]/45 px-4 py-3.5">
               <p className="text-sm text-[#C0EBFF]/90 leading-relaxed">
                 {hasDownload ? (
                   <>
                     Thank you for your interest in{' '}
-                    <span className="font-semibold text-[#F4F4F5]">{project.title}</span>. You can
-                    download and try the Android app now — it is still being improved, and the full
-                    release will be live soon. Please contact me if you would like to know more.
+                    <span className="font-semibold text-[#F4F4F5]">{project.title}</span>. {'Download APK available now' + (apkVersion ? ' (' + apkVersion + ')' : '') + (isLive ? ' — the latest Android APK is ready from the button below.' : ' — you can download and try the Android app now; it is still being improved.')} Please contact me if you would like to know more.
                   </>
                 ) : (
                   <>
                     Thank you for your interest in{' '}
                     <span className="font-semibold text-[#F4F4F5]">{project.title}</span>. This
-                    project is not live yet — I am working on it now, and it will be live soon.
+                    project is not live yet — I am working on it now.
                     Please check back, or contact me if you would like to know more.
                   </>
                 )}
@@ -147,7 +145,7 @@ export const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClo
                         className="btn-accent-gradient inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold whitespace-nowrap"
                       >
                         <Download className="w-4 h-4" />
-                        <span>Download APK</span>
+                        <span>Download APK{apkVersion ? ` ${apkVersion}` : ''}</span>
                       </a>
                     )}
 
