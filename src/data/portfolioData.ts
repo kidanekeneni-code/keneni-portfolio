@@ -43,9 +43,9 @@ export const PROJECTS: ProjectItem[] = [
     title: 'ForgePlate',
     subtitle: '3D Hardware Design Studio',
     description:
-      'Interactive 3D hardware layout and configuration studio crafted with responsive controls and modern web architecture.',
+      'Unified 3D hardware and live electronics workbench with starter templates, interactive 3D layout and configuration crafted with responsive controls and modern web architecture.',
     longDescription:
-      'ForgePlate is an interactive 3D Hardware Design Studio built for exploring custom hardware layouts right in the browser. It combines tactile visual controls, crisp layout geometry, and clean state management. ForgePlate is finished and live — open it from the Live link to try it.',
+      'ForgePlate is a unified 3D hardware and live electronics workbench with starter templates, built by Keneni Kidane for exploring custom hardware layouts right in the browser. It combines tactile visual controls, crisp layout geometry, and clean state management. ForgePlate is finished and live — open it from the Live link to try it.',
     pills: ['3D Studio', 'Web App'],
     pillTone: 'dark',
     techStack: ['React', 'JavaScript', 'Tailwind', 'HTML', 'CSS', 'Git'],
@@ -60,7 +60,7 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Dealer Marketplace',
     subtitle: 'Real Estate & Vehicle Marketplace — Client Project',
     description:
-      'Real estate and vehicle marketplace website built for a client, with listing discovery, user accounts, saved listings, appointment scheduling, and admin dashboard.',
+      'Real estate and vehicle marketplace website built for a client, with listings, accounts, saved items, appointments and an admin dashboard, with listing discovery, user accounts, saved listings, appointment scheduling, and admin dashboard.',
     longDescription:
       'Dealer Marketplace is a real estate and vehicle marketplace website I built for a client. It combines listing discovery with user accounts, saved listings, appointment scheduling, and an admin dashboard for managing listings and appointments. The website is finished and live for the client and his customers.',
     pills: ['Marketplace', 'Client Work'],
@@ -68,6 +68,7 @@ export const PROJECTS: ProjectItem[] = [
     techStack: ['Next.js', 'React', 'TypeScript', 'Supabase'],
     status: 'Live',
     liveUrl: 'https://mangistudealer.vercel.app',
+    githubUrl: 'https://github.com/kidanekeneni-code/dealer-marketplace',
     imageSrc: '/projects/dealer-marketplace.jpg',
     imageAlt:
       'Dealer Marketplace real estate and vehicle marketplace showing a modern Ethiopian villa house and SUV in warm Addis Ababa twilight',
@@ -78,9 +79,9 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Sentinel',
     subtitle: 'PC & Android Diagnostics and Cybersecurity app',
     description:
-      'PC and Android device diagnostics and personal cybersecurity app. It monitors USB, Bluetooth and Wi-Fi, shows USB name, condition and health, measures real file-transfer speed with charts, scans files and APKs, and for every failure it tells what is wrong and how to fix it step by step. Offline-first, no account, no cloud.',
+      'PC and Android device diagnostics and personal cybersecurity app, offline with no account and fix-it guides. It monitors USB, Bluetooth and Wi-Fi, shows USB name, condition and health, measures real file-transfer speed with charts, scans files and APKs, and for every failure it tells what is wrong and how to fix it step by step. Offline-first, no account, no cloud.',
     longDescription:
-      'Sentinel is a PC and Android device diagnostics and personal cybersecurity app. It monitors USB, Bluetooth and Wi-Fi, shows USB name, condition and health, measures real file-transfer speed with charts, scans files and APKs, and for every failure it tells what is wrong and how to fix it step by step. Offline-first, no account, no cloud.',
+      'Sentinel is a PC and Android device diagnostics and personal cybersecurity app, offline with no account and fix-it guides. It monitors USB, Bluetooth and Wi-Fi, shows USB name, condition and health, measures real file-transfer speed with charts, scans files and APKs, and for every failure it tells what is wrong and how to fix it step by step. Offline-first, no account, no cloud.',
     pills: ['Cybersecurity', 'Offline-first'],
     pillTone: 'dark',
     techStack: ['Python', 'Kotlin', 'HTML', 'CSS', 'JavaScript'],
@@ -96,16 +97,16 @@ export const PROJECTS: ProjectItem[] = [
     title: 'PocketNest',
     subtitle: 'Your money nest in your pocket — Android finance app',
     description:
-      'Android money app for Ethiopia. It reads Telebirr and bank messages on your phone, shows true balances per account, reasons for spending, statistics and a saving plan — in English, Amharic and Afaan Oromoo.',
+      'Android money app for Ethiopia, built by Keneni Kidane (latest v1.2.3: reason popup templates, preserved money and guided setup). It reads Telebirr and bank messages on your phone, shows true balances per account, reasons for spending, statistics and a saving plan — in English, Amharic and Afaan Oromoo.',
     longDescription:
-      'PocketNest is an Android money app for Ethiopia. It reads Telebirr and bank messages on your phone, shows true balances per account, reasons for spending, statistics and a saving plan — in English, Amharic and Afaan Oromoo. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
+      'PocketNest is an Android money app for Ethiopia, built by Keneni Kidane (latest v1.2.3: reason popup templates, preserved money and guided setup). It reads Telebirr and bank messages on your phone, shows true balances per account, reasons for spending, statistics and a saving plan — in English, Amharic and Afaan Oromoo. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
     pills: ['Android App', 'Finance'],
     pillTone: 'light',
     techStack: ['Kotlin', 'Jetpack Compose', 'Room'],
-    status: 'In Development',
-    githubUrl: 'https://github.com/kidanekeneni-code/personal-finance-analyzer',
+    status: 'Live',
+    githubUrl: 'https://github.com/kidanekeneni-code/pocketnest',
     downloadUrl:
-      'https://github.com/kidanekeneni-code/personal-finance-analyzer/releases/download/v1.1.6/personal-finance-analyzer-v1.1.6.apk',
+      'https://github.com/kidanekeneni-code/pocketnest/releases/download/v1.2.3/PocketNest-v1.2.3.apk',
     imageSrc: '/projects/personal-finance-analyzer.jpg',
     imageAlt:
       'PocketNest Android finance app showing rising bar graphs, trend charts, and coins on a dark desk',
@@ -116,13 +117,13 @@ export const PROJECTS: ProjectItem[] = [
     title: 'oroLyrics',
     subtitle: 'Afaan Oromoo Music & Lyrics — Android app',
     description:
-      'Clean Afaan Oromoo music player. Import music from your phone, play in the background, follow synced lyrics, detect the song key and transpose it to your voice.',
+      'Clean Afaan Oromoo music player with timed .lrc lyrics, transpose, scale detection and iTunes previews. Import music from your phone, play in the background, follow synced lyrics, detect the song key and transpose it to your voice.',
     longDescription:
-      'oroLyrics is a clean Afaan Oromoo music player for Android. Import music from your phone, play in the background, follow synced lyrics, detect the song key and transpose it to your voice. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
+      'oroLyrics is a clean Afaan Oromoo music player for Android with timed .lrc lyrics, transpose, scale detection and iTunes previews. Import music from your phone, play in the background, follow synced lyrics, detect the song key and transpose it to your voice. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
     pills: ['Music App', 'UI/UX'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'Tailwind', 'CSS', 'Figma'],
-    status: 'In Development',
+    status: 'Live',
     githubUrl: 'https://github.com/kidanekeneni-code/oromo-lyrics',
         downloadUrl: '/downloads/oroLyrics124.apk',
     imageSrc: '/projects/oromo-lyrics-music.jpg',
@@ -135,14 +136,14 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Focus',
     subtitle: 'Academic Productivity app',
     description:
-      'Academic productivity app for students — study timer with screen-saver mode, tasks, notes and flashcards, courses, exams and progress, in a calm dark design.',
+      'Offline academic productivity app for students — study timer with screen-saver mode, tasks, plan, notes, courses, exams and flashcards, courses, exams and progress, in a calm dark design.',
     longDescription:
-      'Focus is an academic productivity app for students — study timer with screen-saver mode, tasks, notes and flashcards, courses, exams and progress, in a calm dark design. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
+      'Focus is an offline academic productivity app for students — study timer with screen-saver mode, tasks, plan, notes, courses, exams and flashcards, courses, exams and progress, in a calm dark design. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
     pills: ['Productivity', 'Frontend'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'HTML', 'CSS', 'Git'],
-    status: 'In Development',
-    githubUrl: 'https://github.com/kidanekeneni-code/focus-academic-productivity',
+    status: 'Live',
+    githubUrl: 'https://github.com/kidanekeneni-code/focus-study-app',
         downloadUrl: '/downloads/Focus.apk',
     imageSrc: '/projects/focus-study-productivity.jpg',
     imageAlt:
@@ -154,9 +155,9 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Biiftu Music Center',
     subtitle: 'Biiftu Music Center website',
     description:
-      'Website for a music and training centre in Dembi Dollo — courses and prices, registration, announcements, three languages and colour themes.',
+      'Website for a music training centre in Dembi Dollo, Oromia, with instrument rental and student, teacher and admin dashboards — courses and prices, registration, announcements, three languages and colour themes.',
     longDescription:
-      'Biiftu Music Center is a website for a music and training centre in Dembi Dollo featuring courses and prices, student registration, announcements, three languages (Afaan Oromoo, Amharic, English), and colour themes.',
+      'Biiftu Music Center is a website for a music training centre in Dembi Dollo, Oromia, with instrument rental and student, teacher and admin dashboards featuring courses and prices, student registration, announcements, three languages (Afaan Oromoo, Amharic, English), and colour themes.',
     pills: ['Website', 'Design'],
     pillTone: 'dark',
     techStack: ['HTML', 'CSS', 'JavaScript', 'Tailwind', 'Figma'],
@@ -172,9 +173,9 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Vision',
     subtitle: '3D Exploration Platform — by Keneni Kidane',
     description:
-      '3D exploration platform designed and built by Keneni Kidane. Photograph a real device, Vision identifies it, then explore an interactive 3D model, explode it into parts, and learn about each part. 29 real devices with real parts.',
+      'Interactive 3D explorer designed and built by Keneni Kidane — open a smartphone in 3D, explode it into parts and learn how each part works. Photograph a real device, Vision identifies it, then explore an interactive 3D model, explode it into parts, and learn about each part. 29 real devices with real parts.',
     longDescription:
-      '3D exploration platform designed and built by Keneni Kidane. Photograph a real device, Vision identifies it, then explore an interactive 3D model, explode it into parts, and learn about each part. 29 real devices with real parts.',
+      'Interactive 3D explorer designed and built by Keneni Kidane — open a smartphone in 3D, explode it into parts and learn how each part works. Photograph a real device, Vision identifies it, then explore an interactive 3D model, explode it into parts, and learn about each part. 29 real devices with real parts.',
     pills: ['3D Explorer', 'By Keneni'],
     pillTone: 'dark',
     techStack: ['React', 'TypeScript', '3D'],
@@ -189,9 +190,9 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Internship Compass',
     subtitle: 'Find your direction. Discover your next opportunity.',
     description:
-      'Student platform to find internships and scholarships, with matching that explains why each opportunity fits you, a tracker, CV builder and deadline calendar.',
+      'Student platform to find internships and scholarships for Ethiopian students, check eligibility and track applications, with matching that explains why each opportunity fits you, a tracker, CV builder and deadline calendar.',
     longDescription:
-      'Find your direction. Discover your next opportunity. A student platform to find internships and scholarships, with matching that explains why each opportunity fits you, a tracker, CV builder and deadline calendar. Internship Compass is finished and live — open it from the Live link to try it.',
+      'Find your direction. Discover your next opportunity. A student platform to find internships and scholarships for Ethiopian students, check eligibility and track applications, with matching that explains why each opportunity fits you, a tracker, CV builder and deadline calendar. Internship Compass is finished and live — open it from the Live link to try it.',
     pills: ['Opportunities', 'By Keneni'],
     pillTone: 'dark',
     techStack: ['React', 'TypeScript', 'Tailwind'],
@@ -207,9 +208,9 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Haramaya Lounges',
     subtitle: 'Haramaya University Lounge Guide & Map',
     description:
-      'Students choose a lounge inside Haramaya University, see menu details, prices and availability (open/closed, seats free or full, sold-out items), and follow a map inside the app to find where the lounge is. Sample lounges for now, real data coming.',
+      'Students choose a lounge inside Haramaya University, see menus, prices and availability, with search/compare, offers, ratings, prepaid contract accounts, campus map directions, owner/admin tools and an installable PWA; clearly labelled sample data, not yet deployed (open/closed, seats free or full, sold-out items), and follow a map inside the app to find where the lounge is. Sample lounges for now, real data coming.',
     longDescription:
-      'Students choose a lounge inside Haramaya University, see menu details, prices and availability (open/closed, seats free or full, sold-out items), and follow a map inside the app to find where the lounge is. Sample lounges for now, real data coming.',
+      'Students choose a lounge inside Haramaya University, see menus, prices and availability, with search/compare, offers, ratings, prepaid contract accounts, campus map directions, owner/admin tools and an installable PWA; clearly labelled sample data, not yet deployed (open/closed, seats free or full, sold-out items), and follow a map inside the app to find where the lounge is. Sample lounges for now, real data coming.',
     pills: ['Lounge Guide', 'Interactive Map'],
     pillTone: 'dark',
     techStack: ['HTML', 'CSS', 'JavaScript', 'Leaflet', 'OpenStreetMap'],
