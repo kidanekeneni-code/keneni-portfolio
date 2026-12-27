@@ -60,7 +60,7 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Dealer Marketplace',
     subtitle: 'Real Estate & Vehicle Marketplace — Client Project',
     description:
-      'Real estate and vehicle marketplace website built for a client, with listings, accounts, saved items, appointments and an admin dashboard, with listing discovery, user accounts, saved listings, appointment scheduling, and admin dashboard.',
+      'Real estate and vehicle marketplace website built for a client, with listing discovery, user accounts, saved listings, appointment scheduling, and an admin dashboard.',
     longDescription:
       'Dealer Marketplace is a real estate and vehicle marketplace website I built for a client. It combines listing discovery with user accounts, saved listings, appointment scheduling, and an admin dashboard for managing listings and appointments. The website is finished and live for the client and his customers.',
     pills: ['Marketplace', 'Client Work'],
@@ -123,7 +123,7 @@ export const PROJECTS: ProjectItem[] = [
     pills: ['Music App', 'UI/UX'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'Tailwind', 'CSS', 'Figma'],
-    status: 'Live',
+    status: 'In Development',
     githubUrl: 'https://github.com/kidanekeneni-code/oromo-lyrics',
         downloadUrl: '/downloads/oroLyrics124.apk',
     imageSrc: '/projects/oromo-lyrics-music.jpg',
@@ -136,13 +136,13 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Focus',
     subtitle: 'Academic Productivity app',
     description:
-      'Offline academic productivity app for students — study timer with screen-saver mode, tasks, plan, notes, courses, exams and flashcards, courses, exams and progress, in a calm dark design.',
+      'Offline academic productivity app for students — study timer with screen-saver mode, tasks, plan, notes, courses, exams, flashcards and progress, in a calm dark design.',
     longDescription:
-      'Focus is an offline academic productivity app for students — study timer with screen-saver mode, tasks, plan, notes, courses, exams and flashcards, courses, exams and progress, in a calm dark design. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
+      'Focus is an offline academic productivity app for students — study timer with screen-saver mode, tasks, plan, notes, courses, exams, flashcards and progress, in a calm dark design. You can download and try the Android app now. It is still being improved, and I would love your feedback.',
     pills: ['Productivity', 'Frontend'],
     pillTone: 'light',
     techStack: ['React', 'JavaScript', 'HTML', 'CSS', 'Git'],
-    status: 'Live',
+    status: 'In Development',
     githubUrl: 'https://github.com/kidanekeneni-code/focus-study-app',
         downloadUrl: '/downloads/Focus.apk',
     imageSrc: '/projects/focus-study-productivity.jpg',
