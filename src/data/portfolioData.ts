@@ -236,8 +236,7 @@ export const ABOUT_STATS: StatItem[] = [
     placeholderNote: '',
   },
   {
-    id: 'stat-clients',
-    value: '20+',
+    id: 'stat-clients', value: '13+',
     label: 'Happy Clients',
     placeholderNote: '',
   },
@@ -293,7 +292,7 @@ export const EDUCATION_ROWS: ResumeRowItem[] = [
   },
 ];
 
-export const EXPERIENCE_ROWS: ResumeRowItem[] = [
+export const EXPERIENCE_ROWS: ResumeRowItem[] = [ { id: 'exp-pocketnest-launch', period: 'Dec 2026', roleOrDegree: 'Creator & Developer — PocketNest (Launched)', institution: 'Independent product · Android · Ethiopia', description: 'I built and launched PocketNest, an Android app that helps people in Ethiopia track their Telebirr and bank money from SMS. It shows the true balance for each account and SIM, pops up instantly to ask the reason for a transaction, and includes statistics, a saving plan and preserved money — all offline and private on the phone. I published the APK, shared the launch on LinkedIn, and keep improving the app from user feedback and updates.', placeholderLabel: '', links: [ { label: 'Download APK v1.2.3', href: 'https://github.com/kidanekeneni-code/pocketnest/releases/download/v1.2.3/PocketNest-v1.2.3.apk' }, { label: 'GitHub', href: 'https://github.com/kidanekeneni-code/pocketnest' }, { label: 'LinkedIn launch post', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7542916925023059968/' } ] },
   {
     id: 'exp-dealer-marketplace',
     period: '2026',
