@@ -143,7 +143,7 @@ export const ResumeSection: React.FC = () => {
                 </div>
 
                 <p className="md:col-span-5 text-sm text-[#C0EBFF]/75 leading-relaxed">
-                  {row.description}
+                  {row.description}{row.links ? (<span className="mt-3 flex flex-wrap gap-x-5 gap-y-2">{row.links.map((link) => (<a key={link.href} href={link.href} target="_blank" rel="noreferrer" className="font-semibold text-[#F59E71] underline underline-offset-4 hover:opacity-80">{link.label}</a>))}</span>) : null}
                 </p>
               </div>
             ))}
@@ -185,7 +185,7 @@ export const ResumeSection: React.FC = () => {
                 </div>
 
                 <p className="md:col-span-5 text-sm text-[#C0EBFF]/75 leading-relaxed">
-                  {row.description}
+                  {row.description}{row.links ? (<span className="mt-3 flex flex-wrap gap-x-5 gap-y-2">{row.links.map((link) => (<a key={link.href} href={link.href} target="_blank" rel="noreferrer" className="font-semibold text-[#F59E71] underline underline-offset-4 hover:opacity-80">{link.label}</a>))}</span>) : null}
                 </p>
               </div>
             ))}
