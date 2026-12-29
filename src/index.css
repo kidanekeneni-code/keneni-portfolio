@@ -392,6 +392,50 @@
   transition-delay: 0.16s;
 }
 
+/* Landing cascade: contents assemble piece by piece after the dissolve */
+.page-columns > aside > *,
+.page-columns > div > header > *,
+.page-columns main > section:first-child > * {
+  transition:
+    opacity 0.55s ease,
+    transform 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.55s ease;
+}
+.page-waiting .page-columns > aside > *,
+.page-waiting .page-columns main > section:first-child > * {
+  opacity: 0;
+  transform: translateY(22px) scale(0.96);
+  filter: blur(8px);
+}
+.page-waiting .page-columns > div > header > * {
+  opacity: 0;
+  transform: translateY(-14px) scale(0.94);
+  filter: blur(5px);
+}
+.page-revealed .page-columns > aside > *:nth-child(1),
+.page-revealed .page-columns main > section:first-child > *:nth-child(1) { transition-delay: 0.10s; }
+.page-revealed .page-columns > aside > *:nth-child(2),
+.page-revealed .page-columns main > section:first-child > *:nth-child(2) { transition-delay: 0.17s; }
+.page-revealed .page-columns > aside > *:nth-child(3),
+.page-revealed .page-columns main > section:first-child > *:nth-child(3) { transition-delay: 0.24s; }
+.page-revealed .page-columns > aside > *:nth-child(4),
+.page-revealed .page-columns main > section:first-child > *:nth-child(4) { transition-delay: 0.31s; }
+.page-revealed .page-columns > aside > *:nth-child(n+5),
+.page-revealed .page-columns main > section:first-child > *:nth-child(n+5) { transition-delay: 0.38s; }
+.page-revealed .page-columns > div > header > *:nth-child(1) { transition-delay: 0.12s; }
+.page-revealed .page-columns > div > header > *:nth-child(2) { transition-delay: 0.19s; }
+.page-revealed .page-columns > div > header > *:nth-child(n+3) { transition-delay: 0.26s; }
+/* Energy ring pulse around card + hero as they materialise */
+.page-revealed .page-columns > aside,
+.page-revealed .page-columns main > section:first-child {
+  animation: landingEnergy 0.9s ease-out 0.08s;
+}
+@keyframes landingEnergy {
+  0% { box-shadow: 0 0 0 1px rgba(192,235,255,0.0), 0 0 0 rgba(192,235,255,0); }
+  35% { box-shadow: 0 0 0 1px rgba(192,235,255,0.55), 0 0 42px rgba(0,43,76,0.9), 0 0 24px rgba(245,158,113,0.35); }
+  100% { box-shadow: 0 0 0 1px rgba(192,235,255,0), 0 0 0 rgba(192,235,255,0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
