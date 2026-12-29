@@ -293,48 +293,103 @@
 }
 
 /*
- * Intro blend: as the K intro dissolves, the page itself animates in —
- * backdrop settles from a slight zoom, profile card rises, nav slides
- * down, hero fades up from blur — staggered, done in about 0.7s.
+ * Futuristic intro blend: as the K intro dissolves (~2s total), the page
+ * materialises — holographic grid + scan sweep over the backdrop, profile
+ * card swings in with 3D tilt, nav drops, hero unclips from a scan slit
+ * with chromatic settle. Staggered, settled in about 0.75s.
  * IntroOverlay flips .page-waiting -> .page-revealed just before fading.
  */
+.page-columns {
+  perspective: 1200px;
+}
 .enter-backdrop,
 .page-columns > aside,
 .page-columns > div > header,
 .page-columns main > section:first-child {
   transition:
-    opacity 0.6s ease,
-    transform 0.6s cubic-bezier(0.16, 1, 0.3, 1),
-    filter 0.6s ease;
+    opacity 0.65s ease,
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.65s ease,
+    clip-path 0.65s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform, filter;
 }
+/* Holographic grid flash + scan line sweeping the revealed page */
+.enter-backdrop::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(192, 235, 255, 0.13) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(192, 235, 255, 0.13) 1px, transparent 1px);
+  background-size: 46px 46px;
+  opacity: 0;
+  pointer-events: none;
+}
+.enter-backdrop::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -12%;
+  height: 110px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(192, 235, 255, 0.1) 55%,
+    rgba(192, 235, 255, 0.55) 97%,
+    rgba(245, 158, 113, 0.8)
+  );
+  opacity: 0;
+  pointer-events: none;
+}
+.page-revealed .enter-backdrop::before {
+  animation: holoGridFlash 0.9s ease-out forwards;
+}
+.page-revealed .enter-backdrop::after {
+  animation: pageScanSweep 0.85s cubic-bezier(0.6, 0, 0.3, 1) forwards;
+}
+@keyframes holoGridFlash {
+  0% { opacity: 0; }
+  25% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes pageScanSweep {
+  0% { opacity: 0; transform: translateY(0); }
+  15% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(118vh); }
+}
 .page-waiting .enter-backdrop {
-  opacity: 0.35;
-  transform: scale(1.06);
+  opacity: 0.3;
+  transform: scale(1.08);
+  filter: saturate(1.6);
 }
 .page-waiting .page-columns > aside {
   opacity: 0;
-  transform: translateY(26px) scale(0.97);
-  filter: blur(10px);
+  transform: translateY(34px) rotateY(-14deg) rotateX(6deg) scale(0.94);
+  filter: blur(12px) saturate(1.8);
 }
 .page-waiting .page-columns > div > header {
   opacity: 0;
-  transform: translateY(-18px);
+  transform: translateY(-26px) rotateX(38deg) scale(0.97);
   filter: blur(6px);
 }
 .page-waiting .page-columns main > section:first-child {
   opacity: 0;
-  transform: translateY(30px) scale(0.985);
-  filter: blur(10px);
+  transform: translateY(38px) rotateX(10deg) scale(0.96);
+  filter: blur(12px) saturate(1.8);
+  clip-path: inset(46% 0 46% 0);
+}
+.page-revealed .page-columns main > section:first-child {
+  clip-path: inset(0 0 0 0);
 }
 .page-revealed .page-columns > aside {
   transition-delay: 0.02s;
 }
 .page-revealed .page-columns > div > header {
-  transition-delay: 0.08s;
+  transition-delay: 0.09s;
 }
 .page-revealed .page-columns main > section:first-child {
-  transition-delay: 0.14s;
+  transition-delay: 0.16s;
 }
 
 @media (prefers-reduced-motion: reduce) {
