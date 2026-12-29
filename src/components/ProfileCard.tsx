@@ -11,7 +11,7 @@ export const ProfileCard: React.FC = () => {
       className="w-full lg:w-[348px] xl:w-[360px] shrink-0 lg:sticky lg:top-6 lg:self-start z-20"
     >
       <div className="bento-card rounded-[28px] p-6 sm:p-7 flex flex-col gap-5">
-        {/* Top Header Row: Animated K-swoosh video logo + bold brand name */}
+        {/* Top Header Row: Animated K string logo + bold brand name */}
         <a href="#home" className="flex items-center gap-3 group">
           <AnimatedLogo className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl transition-colors group-hover:border-[#F59E71]" />
           <span className="font-display-syne text-xl font-bold tracking-tight text-[#F4F4F5] leading-tight">
