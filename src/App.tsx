@@ -8,6 +8,7 @@ import { ServicesSection } from './components/ServicesSection';
 import { ResumeSection } from './components/ResumeSection';
 import { ContactSection } from './components/ContactSection';
 import { ProjectLightbox } from './components/ProjectLightbox';
+import { IntroOverlay } from './components/IntroOverlay';
 import { ProjectItem } from './types/portfolio';
 
 const OBSERVED_SECTION_IDS = [
@@ -100,6 +101,7 @@ export default function App() {
 
   return (
     <div className="relative min-h-screen overflow-x-clip">
+      <IntroOverlay />
       {/* Fixed Blurry Moving Backdrop — Dark Ocean Blue #002B4C, Ice #C0EBFF, Summer Orange #F59E71 over #050505 */}
       <div
         aria-hidden="true"
