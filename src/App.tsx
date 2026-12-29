@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ProfileCard } from './components/ProfileCard';
 import { GlassNavbar } from './components/GlassNavbar';
 import { HeroSection } from './components/HeroSection';
@@ -25,6 +25,9 @@ export default function App() {
   const [activeSection, setActiveSection] = useState<string>('home');
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
   const [cvNoticeVisible, setCvNoticeVisible] = useState(false);
+  // Page entrance starts as the intro begins to dissolve (see index.css).
+  const [revealed, setRevealed] = useState(false);
+  const handleReveal = useCallback(() => setRevealed(true), []);
   const clickLockUntilRef = useRef<number>(0);
 
   // Sync Tailwind v4 .dark class on <html>
@@ -100,12 +103,14 @@ export default function App() {
   };
 
   return (
-    <div className="relative min-h-screen overflow-x-clip">
-      <IntroOverlay />
+    <div
+      className={`relative min-h-screen overflow-x-clip ${revealed ? 'page-revealed' : 'page-waiting'}`}
+    >
+      <IntroOverlay onReveal={handleReveal} />
       {/* Fixed Blurry Moving Backdrop — Dark Ocean Blue #002B4C, Ice #C0EBFF, Summer Orange #F59E71 over #050505 */}
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#050505]"
+        className="enter-backdrop pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#050505]"
       >
         <div className="ambient-orb-ocean absolute -top-32 -right-16 w-[560px] h-[560px] sm:w-[820px] sm:h-[820px] rounded-full" />
         <div className="ambient-orb-ice absolute top-[20%] -left-24 w-[420px] h-[420px] sm:w-[640px] sm:h-[640px] rounded-full" />
@@ -115,7 +120,7 @@ export default function App() {
       </div>
 
       {/* Centered Split-Screen Container (max-width 1380px, 24px-32px padding) */}
-      <div className="relative z-10 max-w-[1380px] mx-auto px-6 lg:px-8 py-6 lg:py-8 flex flex-col lg:flex-row items-start gap-8 lg:gap-10 xl:gap-12">
+      <div className="page-columns relative z-10 max-w-[1380px] mx-auto px-6 lg:px-8 py-6 lg:py-8 flex flex-col lg:flex-row items-start gap-8 lg:gap-10 xl:gap-12">
         {/* Left Sticky Profile Card (348px-360px on desktop, stacks on mobile) */}
         <ProfileCard />
 

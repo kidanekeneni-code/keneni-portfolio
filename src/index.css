@@ -292,6 +292,51 @@
   background: rgba(192, 235, 255, 0.32);
 }
 
+/*
+ * Intro blend: as the K intro dissolves, the page itself animates in —
+ * backdrop settles from a slight zoom, profile card rises, nav slides
+ * down, hero fades up from blur — staggered, done in about 0.7s.
+ * IntroOverlay flips .page-waiting -> .page-revealed just before fading.
+ */
+.enter-backdrop,
+.page-columns > aside,
+.page-columns > div > header,
+.page-columns main > section:first-child {
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.6s ease;
+  will-change: opacity, transform, filter;
+}
+.page-waiting .enter-backdrop {
+  opacity: 0.35;
+  transform: scale(1.06);
+}
+.page-waiting .page-columns > aside {
+  opacity: 0;
+  transform: translateY(26px) scale(0.97);
+  filter: blur(10px);
+}
+.page-waiting .page-columns > div > header {
+  opacity: 0;
+  transform: translateY(-18px);
+  filter: blur(6px);
+}
+.page-waiting .page-columns main > section:first-child {
+  opacity: 0;
+  transform: translateY(30px) scale(0.985);
+  filter: blur(10px);
+}
+.page-revealed .page-columns > aside {
+  transition-delay: 0.02s;
+}
+.page-revealed .page-columns > div > header {
+  transition-delay: 0.08s;
+}
+.page-revealed .page-columns main > section:first-child {
+  transition-delay: 0.14s;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

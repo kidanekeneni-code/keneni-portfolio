@@ -26,7 +26,7 @@ const PARTICLES = Array.from({ length: 26 }, (_, i) => {
   };
 });
 
-export const IntroOverlay: React.FC = () => {
+export const IntroOverlay: React.FC<{ onReveal?: () => void }> = ({ onReveal }) => {
   const [phase, setPhase] = useState<'show' | 'leaving' | 'gone'>(() => {
     try {
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return 'gone';
@@ -37,19 +37,37 @@ export const IntroOverlay: React.FC = () => {
     return 'show';
   });
   const timers = useRef<number[]>([]);
+  const goneTimer = useRef<number | undefined>(undefined);
+  const revealedRef = useRef(false);
+
+  // Start the page entrance just before the dissolve, so the fade reveals
+  // content already moving instead of a page standing still underneath.
+  const reveal = useCallback(() => {
+    if (revealedRef.current) return;
+    revealedRef.current = true;
+    onReveal?.();
+  }, [onReveal]);
 
   const finish = useCallback(() => {
+    reveal();
     try {
       sessionStorage.setItem('k-intro-seen', '1');
     } catch {
       /* ignore */
     }
     setPhase((p) => (p === 'show' ? 'leaving' : p));
-    timers.current.push(window.setTimeout(() => setPhase('gone'), FADE_MS));
-  }, []);
+    window.clearTimeout(goneTimer.current);
+    goneTimer.current = window.setTimeout(() => setPhase('gone'), FADE_MS);
+  }, [reveal]);
+
+  // No intro (repeat view / reduced motion): reveal the page right away.
+  useEffect(() => {
+    if (phase === 'gone') reveal();
+  }, [phase, reveal]);
 
   useEffect(() => {
     if (phase !== 'show') return;
+    timers.current.push(window.setTimeout(reveal, SHOW_MS - 400));
     timers.current.push(window.setTimeout(finish, SHOW_MS));
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') finish();
@@ -63,7 +81,7 @@ export const IntroOverlay: React.FC = () => {
       timers.current.forEach((t) => window.clearTimeout(t));
       timers.current = [];
     };
-  }, [phase, finish]);
+  }, [phase, finish, reveal]);
 
   if (phase === 'gone') return null;
 
@@ -76,8 +94,8 @@ export const IntroOverlay: React.FC = () => {
       onClick={finish}
     >
       <style>{`
-        .k-intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(60% 50% at 50% 42%,#002B4C 0%,#071421 42%,#050505 72%);color:#fff;cursor:pointer;transition:opacity .35s ease,transform .35s ease}
-        .k-intro[data-leaving]{opacity:0;transform:scale(1.04);pointer-events:none}
+        .k-intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(60% 50% at 50% 42%,#002B4C 0%,#071421 42%,#050505 72%);color:#fff;cursor:pointer;transition:opacity .35s ease,transform .35s ease,filter .35s ease}
+        .k-intro[data-leaving]{opacity:0;transform:scale(1.04);filter:blur(8px);pointer-events:none}
         .k-intro-wave{position:absolute;inset:auto -10% -32% -10%;height:55%;border-radius:50%;background:radial-gradient(closest-side,transparent 78%,rgba(245,158,113,.50) 92%,transparent 100%);filter:blur(18px);opacity:0;animation:k-intro-wave 1.65s ease forwards}
         .k-intro-wave.two{inset:-38% -15% auto -15%;animation-delay:.06s;background:radial-gradient(closest-side,transparent 78%,rgba(192,235,255,.42) 92%,transparent 100%)}
         @keyframes k-intro-wave{0%{opacity:0;transform:scale(.92)}30%,85%{opacity:.8}100%{opacity:.45;transform:scale(1.05)}}
