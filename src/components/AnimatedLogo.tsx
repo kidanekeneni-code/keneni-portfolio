@@ -24,10 +24,10 @@ export const AnimatedLogo: React.FC<AnimatedLogoProps> = ({
     >
       <style>{`
         .k-logo-line{fill:none;stroke:#fff;stroke-width:17;stroke-linecap:round;stroke-linejoin:round}
-        .k-logo-svg{filter:drop-shadow(0 0 7px rgba(255,255,255,.35));animation:k-logo-cycle 6s ease-in-out infinite}
-        .k-logo-tail{stroke-dasharray:180;stroke-dashoffset:180;animation:k-logo-tail 6s ease infinite}
-        .k-logo-upper{stroke-dasharray:1000;stroke-dashoffset:1000;animation:k-logo-upper 6s ease-in-out infinite}
-        .k-logo-lower{stroke-dasharray:1000;stroke-dashoffset:1000;animation:k-logo-lower 6s ease-in-out infinite}
+        .k-logo-svg{filter:drop-shadow(0 0 7px rgba(255,255,255,.35));animation:k-logo-cycle 4.3s ease-in-out infinite}
+        .k-logo-tail{stroke-dasharray:180;stroke-dashoffset:180;animation:k-logo-tail 4.3s ease infinite}
+        .k-logo-upper{stroke-dasharray:1000;stroke-dashoffset:1000;animation:k-logo-upper 4.3s ease-in-out infinite}
+        .k-logo-lower{stroke-dasharray:1000;stroke-dashoffset:1000;animation:k-logo-lower 4.3s ease-in-out infinite}
         @keyframes k-logo-cycle{0%,92%{opacity:1}97%,100%{opacity:0}}
         @keyframes k-logo-tail{0%{stroke-dashoffset:180;opacity:1}7%{stroke-dashoffset:0;opacity:1}14%,100%{stroke-dashoffset:0;opacity:0}}
         @keyframes k-logo-upper{0%,7%{stroke-dashoffset:1000}38%,100%{stroke-dashoffset:0}}
