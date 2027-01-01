@@ -52,7 +52,7 @@ export const PROJECTS: ProjectItem[] = [
     status: 'Live',
     liveUrl: 'https://forgeplate-psi.vercel.app',
     imageSrc: '/projects/forgeplate-3d-studio.jpg',
-    imageAlt: 'ForgePlate 3D hardware design studio showing a precision 3D printer fabricating a glowing geometric bracket alongside CNC machined parts',
+    imageAlt: 'Real photo of a desktop 3D printer working in a workshop',
     artworkVariant: 'forgeplate',
   },
   {
@@ -71,7 +71,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/kidanekeneni-code/dealer-marketplace',
     imageSrc: '/projects/dealer-marketplace.jpg',
     imageAlt:
-      'Dealer Marketplace real estate and vehicle marketplace showing a modern Ethiopian villa house and SUV in warm Addis Ababa twilight',
+      'Real photo of a modern luxury house with garden at evening',
     artworkVariant: 'dealer-marketplace',
   },
   {
@@ -87,9 +87,9 @@ export const PROJECTS: ProjectItem[] = [
     techStack: ['Python', 'Kotlin', 'HTML', 'CSS', 'JavaScript'],
     status: 'In Development',
     githubUrl: 'https://github.com/kidanekeneni-code/sentinel-security-suite',
-    imageSrc: '/projects/sentinel-desktop.png',
+    imageSrc: '/projects/sentinel.jpg',
     imageAlt:
-      'Sentinel desktop app showing PC and Android device diagnostics and cybersecurity monitoring',
+      'Real photo of a dark cybersecurity desk with security monitors',
     artworkVariant: 'sentinel',
   },
   {
@@ -109,7 +109,7 @@ export const PROJECTS: ProjectItem[] = [
       'https://github.com/kidanekeneni-code/pocketnest/releases/download/v1.2.3/PocketNest-v1.2.3.apk',
     imageSrc: '/projects/personal-finance-analyzer.jpg',
     imageAlt:
-      'PocketNest Android finance app showing rising bar graphs, trend charts, and coins on a dark desk',
+      'Real photo of a person using a smartphone and bank card for mobile money',
     artworkVariant: 'personal-finance-analyzer',
   },
   {
@@ -128,7 +128,7 @@ export const PROJECTS: ProjectItem[] = [
         downloadUrl: '/downloads/oroLyrics124.apk',
     imageSrc: '/projects/oromo-lyrics-music.jpg',
     imageAlt:
-      'oroLyrics traditional Ethiopian krar stringed instrument with glowing musical notes and soundwaves',
+      'Real photo of a singer performing with a microphone',
     artworkVariant: 'oromo-lyrics',
   },
   {
@@ -147,7 +147,7 @@ export const PROJECTS: ProjectItem[] = [
         downloadUrl: '/downloads/Focus.apk',
     imageSrc: '/projects/focus-study-productivity.jpg',
     imageAlt:
-      'Focus academic productivity app showing a student studying calmly at a tidy desk with a laptop, stacked books, and warm lamp light',
+      'Real photo of a student studying with a laptop and notebook',
     artworkVariant: 'focus',
   },
   {
@@ -165,7 +165,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/kidanekeneni-code/biiftu-music-center',
     imageSrc: '/projects/biftu-music-centre.jpg',
     imageAlt:
-      'Biiftu Music Center studio stage with a synthesizer keyboard, acoustic guitar, and vocal microphone in warm golden light',
+      'Real photo of a piano lesson with a teacher and student',
     artworkVariant: 'biftu',
   },
   {
@@ -182,7 +182,7 @@ export const PROJECTS: ProjectItem[] = [
     status: 'In Development',
     githubUrl: 'https://github.com/kidanekeneni-code/vision-3d-explorer',
     imageSrc: '/projects/vision-3d-explorer.jpg',
-    imageAlt: 'Vision 3D exploration platform showing a smartphone exploded into its internal hardware parts floating in dark space with glowing ice blue and summer orange highlights',
+    imageAlt: 'Real photo of hands holding a smartphone showing an augmented reality view',
     artworkVariant: 'vision',
   },
   {
@@ -200,7 +200,7 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: 'https://internship-compass-ochre.vercel.app',
     githubUrl: 'https://github.com/kidanekeneni-code/internship-compass',
     imageSrc: '/projects/internship-compass.jpg',
-    imageAlt: 'Internship Compass showing an Ethiopian university student holding a glowing compass overlooking a campus with luminous pathways of opportunity at twilight',
+    imageAlt: 'Real photo of a job interview in a bright office',
     artworkVariant: 'internship-compass',
   },
   {
@@ -217,7 +217,7 @@ export const PROJECTS: ProjectItem[] = [
     status: 'In Development',
     githubUrl: 'https://github.com/kidanekeneni-code/haramaya-lounges',
     imageSrc: '/projects/haramaya-lounges.jpg',
-    imageAlt: 'Haramaya Lounges showing Ethiopian university students sharing food and coffee in a warm lounge cafe with a glowing interactive map path and pins',
+    imageAlt: 'Real photo of friends sharing coffee in a cafe lounge',
     artworkVariant: 'haramaya-lounges',
   },
   {
@@ -233,7 +233,7 @@ export const PROJECTS: ProjectItem[] = [
     techStack: ['HTML', 'CSS', 'JavaScript', 'WebGL'],
     status: 'In Development',
     imageSrc: '/projects/fixora-academy.jpg',
-    imageAlt: 'Fixora Academy futuristic repair learning website with a laptop, phone and glowing orbit rings',
+    imageAlt: 'Real photo of a hand repairing an open laptop motherboard with a screwdriver',
     artworkVariant: 'vision',
   },
 ];
