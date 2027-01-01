@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Fixora Academy">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#082F49"/><stop offset=".55" stop-color="#04101F"/><stop offset="1" stop-color="#02060D"/></linearGradient>
+<pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#2DD4BF" stroke-opacity=".14"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#g)"/>
+<ellipse cx="600" cy="360" rx="320" ry="198" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-dasharray="14 16" opacity=".8"/>
+<ellipse cx="600" cy="360" rx="230" ry="142" fill="none" stroke="#C0EBFF" stroke-width="2" stroke-dasharray="4 14" opacity=".7"/>
+<rect x="330" y="210" width="540" height="350" rx="28" fill="#06182B" stroke="#2DD4BF" stroke-width="5"/>
+<rect x="360" y="240" width="480" height="280" fill="#082F49"/>
+<rect x="390" y="275" width="180" height="26" rx="13" fill="#2DD4BF"/><rect x="390" y="320" width="260" height="26" rx="13" fill="#C0EBFF"/>
+<rect x="390" y="365" width="220" height="26" rx="13" fill="#F59E71"/>
+<rect x="390" y="430" width="120" height="26" rx="13" fill="#2DD4BF"/><rect x="540" y="430" width="120" height="26" rx="13" fill="#7DF9C6"/><rect x="690" y="430" width="120" height="26" rx="13" fill="#FFD166"/>
+<polygon points="290,600 910,600 960,650 240,650" fill="#0A233A" stroke="#2DD4BF"/>
+<rect x="880" y="300" width="130" height="280" rx="30" fill="#06182B" stroke="#F59E71" stroke-width="5"/>
+<rect x="900" y="340" width="90" height="180" rx="16" fill="#082F49"/><circle cx="945" cy="397" r="17" fill="#2DD4BF"/>
+<rect x="912" y="445" width="66" height="20" rx="10" fill="#C0EBFF"/><rect x="912" y="480" width="66" height="20" rx="10" fill="#F59E71"/>
+<text x="70" y="140" font-family="Segoe UI,Arial,sans-serif" font-size="74" font-weight="800" fill="#fff">FIXORA</text>
+<text x="72" y="195" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="8" fill="#2DD4BF">ACADEMY</text>
+<text x="72" y="725" font-family="Segoe UI,Arial,sans-serif" font-size="34" fill="#C0EBFF">44 courses · 3D practice · badges</text>
+</svg>

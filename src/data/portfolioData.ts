@@ -220,6 +220,22 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Haramaya Lounges showing Ethiopian university students sharing food and coffee in a warm lounge cafe with a glowing interactive map path and pins',
     artworkVariant: 'haramaya-lounges',
   },
+  {
+    id: 'fixora-academy',
+    title: 'Fixora Academy',
+    subtitle: 'Learn to fix PC, phone and electronics — in 3D',
+    description:
+      'A learning website that teaches people to fix PCs, phones and electronics step by step: 44 hardware and software courses, choose your real device model and operating system, practise repairs in a 3D lab with no real hardware, earn badges and a certificate.',
+    longDescription:
+      'Fixora Academy teaches repair in one place instead of jumping from website to website. Courses are classified into hardware, software, phone + PC together, and both — from a crashing PC and changing operating system to resetting your own phone with a PC. You pick your exact PC or phone model and operating system, and the 3D device, parts, ports, keys and lesson steps change to match. Diagnose a problem, practise in the 3D Repair Lab, follow simple step-by-step lessons, and finish with badges and a certificate. Optional study guides and cheat sheets are included for reading.',
+    pills: ['Learning', '3D Practice'],
+    pillTone: 'dark',
+    techStack: ['HTML', 'CSS', 'JavaScript', 'WebGL'],
+    status: 'In Development',
+    imageSrc: '/projects/fixora-academy.svg',
+    imageAlt: 'Fixora Academy futuristic repair learning website with a laptop, phone and glowing orbit rings',
+    artworkVariant: 'vision',
+  },
 ];
 
 export const ABOUT_STATS: StatItem[] = [
