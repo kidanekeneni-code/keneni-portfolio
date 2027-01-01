@@ -84,6 +84,13 @@ const ToolIcon: React.FC<{ id: string }> = ({ id }) => {
           <path d="M15.5 16.8L22.5 21L15.5 25.2V16.8Z" className={accentFill} />
         </svg>
       );
+    case 'php':
+      return (
+        <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">
+          <ellipse cx="18" cy="18" rx="14" ry="9" className={strokeClass} strokeWidth="2" />
+          <text x="18" y="21.5" textAnchor="middle" fontSize="8.5" fontWeight="700" className="fill-[#F59E71]">php</text>
+        </svg>
+      );
     default:
       return (
         <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">

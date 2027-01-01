@@ -409,6 +409,7 @@ export const TOOLS_GRID: ToolCardItem[] = [
   { id: 'cpp', name: 'C++', category: 'Language' },
   { id: 'java', name: 'Java', category: 'Language' },
   { id: 'javafx', name: 'JavaFX', category: 'Desktop UI' },
+  { id: 'php', name: 'PHP', category: 'Backend' },
 ];
 
 export const TESTIMONIALS: TestimonialItem[] = [
