@@ -236,6 +236,74 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Real photo of a hand repairing an open laptop motherboard with a screwdriver',
     artworkVariant: 'vision',
   },
+  {
+    id: 'pc-remote',
+    title: 'PC Remote',
+    subtitle: 'Control your PC from your phone',
+    description:
+      'Android app to control your own PC from your phone: touchpad, keyboard, brightness and volume, open apps and folders, screenshots, media control, live PC stats, Wi-Fi and hotspot control, and camera streaming — private and secure with your own token.',
+    longDescription:
+      'PC Remote lets you control your own PC from your phone. Use the touchpad and keyboard, change brightness and volume, open apps and folders, take screenshots, control media, see live PC stats like CPU, RAM and battery, manage Wi-Fi and hotspot, and stream the PC camera. A small agent runs on the PC and the phone connects privately and securely. A clean public version with a one-command installer is on GitHub for everyone to use.',
+    pills: ['Android App', 'PC Control'],
+    pillTone: 'dark',
+    techStack: ['Kotlin', 'Python', 'HTML', 'CSS', 'JavaScript'],
+    status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/pc-remote-app',
+    imageSrc: '/projects/pc-remote.jpg',
+    imageAlt: 'Real photo of hands holding a smartphone in front of a laptop',
+    artworkVariant: 'vision',
+  },
+  {
+    id: 'roomfit',
+    title: 'RoomFit',
+    subtitle: 'Measure your room with your phone camera',
+    description:
+      'Android app that measures a room in metres with the phone camera — no extra equipment. Check if a bed or furniture fits, and preview paint colours on your wall. Works offline, no account.',
+    longDescription:
+      'RoomFit uses your phone camera to measure a room in metres, with no extra equipment. Check whether a bed or other furniture will fit before you buy or move it, and preview paint colours on your wall. It works offline with no account and no cloud.',
+    pills: ['Android App', 'Camera'],
+    pillTone: 'light',
+    techStack: ['Kotlin', 'Android'],
+    status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/roomfit',
+    imageSrc: '/projects/roomfit.jpg',
+    imageAlt: 'Real photo of hands measuring a wall with a tape measure',
+    artworkVariant: 'focus',
+  },
+  {
+    id: 'dealcore',
+    title: 'DealCore',
+    subtitle: 'Marketplace matching app',
+    description:
+      'Marketplace matching app that connects buyers and sellers: list what you offer or what you need, get matched, and make the deal. Responsive web app with guest demo.',
+    longDescription:
+      'DealCore is a marketplace matching app. List what you are offering or what you are looking for, and DealCore matches buyers with sellers so they can agree and make the deal. It is a responsive web app with a guest demo, built with React, Express and Supabase.',
+    pills: ['Marketplace', 'Web App'],
+    pillTone: 'dark',
+    techStack: ['React', 'Vite', 'Express', 'Supabase'],
+    status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/dealcore',
+    imageSrc: '/projects/dealcore.jpg',
+    imageAlt: 'Real photo of two people shaking hands to close a deal',
+    artworkVariant: 'dealer-marketplace',
+  },
+  {
+    id: 'futuristic-countdown',
+    title: 'Futuristic Countdown Timer',
+    subtitle: 'Magical countdown website',
+    description:
+      'Futuristic interactive countdown website with orbit rings, stars, wishes, fireworks and themes — count down to New Year or set your own timer for any special moment.',
+    longDescription:
+      'A magical futuristic countdown website: glowing orbit rings, stars, make a wish, fireworks and colour themes. Count down to the New Year, or set your own custom timer for any special moment.',
+    pills: ['Website', 'Interactive'],
+    pillTone: 'dark',
+    techStack: ['HTML', 'CSS', 'JavaScript'],
+    status: 'In Development',
+    githubUrl: 'https://github.com/kidanekeneni-code/futuristic-countdown-timer',
+    imageSrc: '/projects/futuristic-countdown.jpg',
+    imageAlt: 'Real photo of colourful fireworks in the night sky',
+    artworkVariant: 'vision',
+  },
 ];
 
 export const ABOUT_STATS: StatItem[] = [
