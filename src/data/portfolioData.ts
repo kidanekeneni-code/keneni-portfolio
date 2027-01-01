@@ -309,7 +309,7 @@ export const PROJECTS: ProjectItem[] = [
 export const ABOUT_STATS: StatItem[] = [
   {
     id: 'stat-projects',
-    value: '20+',
+    value: `${PROJECTS.length}`,
     label: 'Projects',
     placeholderNote: '',
   },
