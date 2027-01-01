@@ -232,7 +232,7 @@ export const PROJECTS: ProjectItem[] = [
     pillTone: 'dark',
     techStack: ['HTML', 'CSS', 'JavaScript', 'WebGL'],
     status: 'In Development',
-    imageSrc: '/projects/fixora-academy.svg',
+    imageSrc: '/projects/fixora-academy.jpg',
     imageAlt: 'Fixora Academy futuristic repair learning website with a laptop, phone and glowing orbit rings',
     artworkVariant: 'vision',
   },
