@@ -10,7 +10,7 @@ export const ProfileCard: React.FC = () => {
       aria-label="Keneni Kidane profile card"
       className="w-full lg:w-[348px] xl:w-[360px] shrink-0 lg:sticky lg:top-6 lg:self-start z-20"
     >
-      <div className="bento-card rounded-[28px] p-6 sm:p-7 flex flex-col gap-5 lg:max-h-[calc(100dvh-3rem)] lg:overflow-y-auto lg:[scrollbar-width:thin] [@media(min-width:1024px)_and_(max-height:900px)]:gap-3 [@media(min-width:1024px)_and_(max-height:900px)]:p-5">
+      <div className="bento-card rounded-[28px] p-6 sm:p-7 flex flex-col gap-5">
         {/* Top Header Row: Animated K string logo + bold brand name */}
         <a href="#home" className="flex items-center gap-3 group">
           <AnimatedLogo className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl transition-colors group-hover:border-[#F59E71]" />
@@ -24,7 +24,7 @@ export const ProfileCard: React.FC = () => {
           aria-label="Portrait of Keneni Kidane"
           className="w-full"
         >
-          <div className="w-full aspect-square [@media(min-width:1024px)_and_(max-height:900px)]:aspect-[4/3] [@media(min-width:1024px)_and_(max-height:700px)]:aspect-[16/10] rounded-[24px] relative overflow-hidden border border-[#C0EBFF]/25 bg-[#0A0A0A]">
+          <div className="w-full aspect-square rounded-[24px] relative overflow-hidden border border-[#C0EBFF]/25 bg-[#0A0A0A]">
             <img
               src={PROFILE.profilePhoto}
               alt={`${PROFILE.name} — ${PROFILE.specialization}`}
